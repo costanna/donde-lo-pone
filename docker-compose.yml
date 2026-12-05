@@ -1,0 +1,9 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: convenio
+      POSTGRES_PASSWORD: convenio
+      POSTGRES_DB: convenio
+    ports:
+      - "5440:5432"
