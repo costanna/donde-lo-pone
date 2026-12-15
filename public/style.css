@@ -1,0 +1,185 @@
+:root {
+  --fondo: #f5f2ea;
+  --papel: #fffdf8;
+  --tinta: #1d1c1a;
+  --tenue: #65615a;
+  --linea: #d8d2c4;
+  --acento: #8c2f1b;
+  --marca: #f6df8f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+  background: var(--fondo);
+  color: var(--tinta);
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+a {
+  color: var(--acento);
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: 16px;
+  padding: 36px 0 16px;
+  border-bottom: 3px double var(--tinta);
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.1rem;
+  font-weight: 600;
+}
+
+.subtitulo {
+  margin: 4px 0 0;
+  color: var(--tenue);
+}
+
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 40px;
+  padding: 28px 0;
+}
+
+label,
+.rotulo {
+  display: block;
+  margin: 0 0 6px;
+  color: var(--tenue);
+  font-family: system-ui, sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--tenue);
+  border-radius: 2px;
+  background: var(--papel);
+  color: var(--tinta);
+  font: inherit;
+  resize: vertical;
+}
+
+button {
+  border: 1px solid var(--linea);
+  border-radius: 2px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 2px;
+}
+
+#enviar {
+  margin-top: 8px;
+  padding: 8px 22px;
+  border-color: var(--acento);
+  background: var(--acento);
+  color: #fff;
+}
+
+#enviar:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+#ejemplos {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#ejemplos button {
+  padding: 4px 0;
+  border: none;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+#resultado {
+  border-top: 1px solid var(--linea);
+  padding-top: 8px;
+}
+
+#respuesta {
+  font-size: 1.15rem;
+}
+
+#citas button {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 10px 12px;
+  border-left: 3px solid var(--linea);
+  text-align: left;
+}
+
+#citas button[aria-pressed="true"] {
+  border-left-color: var(--acento);
+  background: var(--papel);
+}
+
+#citas strong {
+  display: block;
+  color: var(--acento);
+}
+
+.aviso {
+  margin-top: 28px;
+  color: var(--tenue);
+  font-size: 0.9rem;
+}
+
+#articulo {
+  max-height: 75vh;
+  overflow-y: auto;
+  padding: 24px 32px;
+  border: 1px solid var(--linea);
+  background: var(--papel);
+}
+
+#articulo h2 {
+  margin-top: 0;
+  font-size: 1.15rem;
+}
+
+#articulo-texto {
+  white-space: pre-line;
+}
+
+mark {
+  background: var(--marca);
+  color: inherit;
+}
+
+@media (max-width: 800px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  #articulo {
+    padding: 18px;
+  }
+}
