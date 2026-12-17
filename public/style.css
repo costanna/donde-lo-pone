@@ -8,6 +8,17 @@
   --marca: #f6df8f;
 }
 
+:root[data-tema="oscuro"] {
+  --fondo: #171614;
+  --papel: #201e1b;
+  --tinta: #e9e4d8;
+  --tenue: #a39d90;
+  --linea: #3b3832;
+  --acento: #e08a6d;
+  --marca: #6b5514;
+  color-scheme: dark;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -46,6 +57,17 @@ h1 {
 .subtitulo {
   margin: 4px 0 0;
   color: var(--tenue);
+}
+
+.opciones {
+  display: flex;
+  gap: 8px;
+}
+
+.opciones button {
+  padding: 4px 12px;
+  font-family: system-ui, sans-serif;
+  font-size: 0.85rem;
 }
 
 main {
@@ -97,7 +119,7 @@ textarea:focus-visible {
   padding: 8px 22px;
   border-color: var(--acento);
   background: var(--acento);
-  color: #fff;
+  color: var(--papel);
 }
 
 #enviar:disabled {

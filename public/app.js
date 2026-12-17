@@ -93,3 +93,25 @@ for (const boton of document.querySelectorAll("#ejemplos button")) {
     formulario.requestSubmit();
   });
 }
+
+const botonTema = document.getElementById("tema");
+
+const pintarBotonTema = () => {
+  if (document.documentElement.dataset.tema === "oscuro") {
+    botonTema.textContent = "Modo claro";
+  } else {
+    botonTema.textContent = "Modo oscuro";
+  }
+};
+
+botonTema.addEventListener("click", () => {
+  let nuevo = "oscuro";
+  if (document.documentElement.dataset.tema === "oscuro") {
+    nuevo = "claro";
+  }
+  document.documentElement.dataset.tema = nuevo;
+  localStorage.setItem("tema", nuevo);
+  pintarBotonTema();
+});
+
+pintarBotonTema();
