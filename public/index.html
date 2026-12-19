@@ -10,10 +10,15 @@
 <body>
   <header>
     <div>
-      <h1>Pregunta al convenio</h1>
-      <p class="subtitulo">XIX Convenio de consultoría y tecnologías de la información · <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7766">BOE-A-2025-7766</a></p>
+      <h1 data-texto="titulo">Pregunta al convenio</h1>
+      <p class="subtitulo"><span data-texto="subtitulo">XIX Convenio de consultoría y tecnologías de la información</span> · <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7766">BOE-A-2025-7766</a></p>
     </div>
     <div class="opciones">
+      <select id="idioma" aria-label="Idioma">
+        <option value="es">Castellano</option>
+        <option value="ca">Català</option>
+        <option value="en">English</option>
+      </select>
       <button type="button" id="tema">Modo oscuro</button>
     </div>
   </header>
@@ -21,38 +26,39 @@
   <main>
     <section>
       <form id="formulario">
-        <label for="pregunta">Tu pregunta</label>
+        <label for="pregunta" data-texto="tuPregunta">Tu pregunta</label>
         <textarea id="pregunta" rows="3" minlength="5" maxlength="300" required></textarea>
-        <button id="enviar" type="submit">Preguntar</button>
+        <button id="enviar" type="submit" data-texto="preguntar">Preguntar</button>
       </form>
 
-      <p class="rotulo">Por ejemplo</p>
+      <p class="rotulo" data-texto="porEjemplo">Por ejemplo</p>
       <ul id="ejemplos">
-        <li><button type="button">¿Cuántos días de vacaciones tengo?</button></li>
-        <li><button type="button">¿Cuánto dura el periodo de prueba?</button></li>
-        <li><button type="button">¿Cuántos días me dan si me caso?</button></li>
+        <li><button type="button" data-texto="ejemploVacaciones">¿Cuántos días de vacaciones tengo?</button></li>
+        <li><button type="button" data-texto="ejemploPrueba">¿Cuánto dura el periodo de prueba?</button></li>
+        <li><button type="button" data-texto="ejemploBoda">¿Cuántos días me dan si me caso?</button></li>
       </ul>
 
       <div aria-live="polite">
         <p id="estado"></p>
         <div id="resultado" hidden>
           <p id="respuesta"></p>
-          <p class="rotulo">Citas</p>
+          <p class="rotulo" data-texto="citas">Citas</p>
           <ol id="citas"></ol>
         </div>
       </div>
 
-      <p class="aviso">No es asesoramiento legal. No incluye las tablas salariales.</p>
+      <p class="aviso" data-texto="aviso">No es asesoramiento legal. No incluye las tablas salariales.</p>
     </section>
 
     <article id="articulo">
-      <h2 id="articulo-titulo">Texto del convenio</h2>
+      <h2 id="articulo-titulo" data-texto="textoConvenio">Texto del convenio</h2>
       <div id="articulo-texto">
-        <p>Aquí aparece el artículo citado, con el fragmento subrayado.</p>
+        <p data-texto="textoVacio">Aquí aparece el artículo citado, con el fragmento subrayado.</p>
       </div>
     </article>
   </main>
 
+  <script src="textos.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

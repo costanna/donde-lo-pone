@@ -7,6 +7,11 @@ const respuesta = document.getElementById("respuesta");
 const listaCitas = document.getElementById("citas");
 const articuloTitulo = document.getElementById("articulo-titulo");
 const articuloTexto = document.getElementById("articulo-texto");
+const selectorIdioma = document.getElementById("idioma");
+const botonTema = document.getElementById("tema");
+const articuloInicial = articuloTexto.innerHTML;
+
+let idioma = localStorage.getItem("idioma") || "es";
 
 const mostrarArticulo = (cita) => {
   const inicio = cita.articulo.indexOf(cita.texto);
@@ -16,6 +21,7 @@ const mostrarArticulo = (cita) => {
   const marca = document.createElement("mark");
   marca.textContent = cita.texto;
 
+  delete articuloTitulo.dataset.texto;
   articuloTitulo.textContent = cita.titulo;
   articuloTexto.replaceChildren(antes, marca, despues);
   marca.scrollIntoView({ block: "nearest" });
@@ -43,7 +49,7 @@ const crearCita = (cita) => {
 
 const mostrarRespuesta = (datos) => {
   if (!datos.encontrada) {
-    estado.textContent = "No lo sé. No he encontrado nada en el convenio que conteste a eso.";
+    estado.textContent = TEXTOS[idioma].noLoSe;
     return;
   }
 
@@ -60,26 +66,26 @@ const preguntar = async (evento) => {
   evento.preventDefault();
   botonEnviar.disabled = true;
   resultado.hidden = true;
-  estado.textContent = "Buscando en el convenio…";
+  estado.textContent = TEXTOS[idioma].buscando;
 
   try {
     const contestacion = await fetch("/api/preguntar", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ pregunta: campo.value, idioma: "es" }),
+      body: JSON.stringify({ pregunta: campo.value, idioma: idioma }),
     });
 
     if (contestacion.status === 429) {
-      estado.textContent = "Hoy ya se ha llegado al límite de preguntas. Vuelve mañana.";
+      estado.textContent = TEXTOS[idioma].limite;
     } else if (!contestacion.ok) {
-      estado.textContent = "No se ha podido responder. Inténtalo de nuevo en un momento.";
+      estado.textContent = TEXTOS[idioma].error;
     } else {
       const datos = await contestacion.json();
       estado.textContent = "";
       mostrarRespuesta(datos);
     }
   } catch {
-    estado.textContent = "No se ha podido responder. Inténtalo de nuevo en un momento.";
+    estado.textContent = TEXTOS[idioma].error;
   }
 
   botonEnviar.disabled = false;
@@ -94,13 +100,11 @@ for (const boton of document.querySelectorAll("#ejemplos button")) {
   });
 }
 
-const botonTema = document.getElementById("tema");
-
 const pintarBotonTema = () => {
   if (document.documentElement.dataset.tema === "oscuro") {
-    botonTema.textContent = "Modo claro";
+    botonTema.textContent = TEXTOS[idioma].modoClaro;
   } else {
-    botonTema.textContent = "Modo oscuro";
+    botonTema.textContent = TEXTOS[idioma].modoOscuro;
   }
 };
 
@@ -114,4 +118,28 @@ botonTema.addEventListener("click", () => {
   pintarBotonTema();
 });
 
-pintarBotonTema();
+const pintarTextos = () => {
+  document.documentElement.lang = idioma;
+  document.title = TEXTOS[idioma].titulo;
+  selectorIdioma.setAttribute("aria-label", TEXTOS[idioma].idioma);
+
+  for (const elemento of document.querySelectorAll("[data-texto]")) {
+    elemento.textContent = TEXTOS[idioma][elemento.dataset.texto];
+  }
+  pintarBotonTema();
+};
+
+selectorIdioma.addEventListener("change", () => {
+  idioma = selectorIdioma.value;
+  localStorage.setItem("idioma", idioma);
+
+  // La respuesta que haya en pantalla está en el idioma anterior, así que se quita
+  resultado.hidden = true;
+  estado.textContent = "";
+  articuloTitulo.dataset.texto = "textoConvenio";
+  articuloTexto.innerHTML = articuloInicial;
+  pintarTextos();
+});
+
+selectorIdioma.value = idioma;
+pintarTextos();
