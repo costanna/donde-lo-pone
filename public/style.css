@@ -135,6 +135,10 @@ textarea:focus-visible {
   cursor: wait;
 }
 
+#formulario {
+  margin-bottom: 20px;
+}
+
 #ejemplos {
   margin: 0;
   padding: 0;
