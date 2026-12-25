@@ -2,6 +2,8 @@
 
 [English version](#where-does-it-say)
 
+Demo: https://donde-lo-pone.vercel.app
+
 Preguntas en castellano, catalán o inglés sobre el XIX Convenio colectivo estatal de consultoría y tecnologías de la información. La respuesta sale al margen y la frase en la que se apoya, subrayada en el texto oficial. Si no puede citar, contesta «aquí no lo pone». Las pestañas del borde permiten hojear los artículos y las tablas salariales.
 
 Python, FastAPI, PostgreSQL y un modelo en Groq. La pantalla es HTML, CSS y JavaScript sin librerías, con modo oscuro.
