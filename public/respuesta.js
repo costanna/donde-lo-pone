@@ -58,12 +58,24 @@ const mostrarApartado = (apartado, cita) => {
   pestanas.scrollTop = actual.offsetTop - pestanas.offsetTop - pestanas.clientHeight / 2;
 };
 
+const copiarCita = async (boton, cita) => {
+  const enlace = location.origin + "/#" + crearEnlace(cita.numero);
+  const texto = cita.numero + ": «" + cita.texto + "»\n" + enlace;
+  try {
+    await navigator.clipboard.writeText(texto);
+    boton.textContent = TEXTOS[idioma].copiada;
+  } catch {
+    boton.textContent = TEXTOS[idioma].noCopiada;
+  }
+};
+
 const crearCita = (cita) => {
   const boton = document.createElement("button");
   boton.type = "button";
+  boton.className = "frase";
   boton.textContent = cita.numero + ": «" + cita.texto + "»";
   boton.addEventListener("click", () => {
-    for (const otro of listaCitas.querySelectorAll("button")) {
+    for (const otro of listaCitas.querySelectorAll("button.frase")) {
       otro.setAttribute("aria-pressed", "false");
     }
     boton.setAttribute("aria-pressed", "true");
@@ -73,7 +85,13 @@ const crearCita = (cita) => {
   });
 
   const elemento = document.createElement("li");
-  elemento.append(boton);
+  const copiar = document.createElement("button");
+  copiar.type = "button";
+  copiar.className = "copiar";
+  copiar.textContent = TEXTOS[idioma].copiar;
+  copiar.addEventListener("click", () => copiarCita(copiar, cita));
+
+  elemento.append(boton, copiar);
   return elemento;
 };
 
@@ -89,5 +107,5 @@ const mostrarRespuesta = (datos) => {
     listaCitas.append(crearCita(cita));
   }
   nota.hidden = false;
-  listaCitas.querySelector("button").click();
+  listaCitas.querySelector("button.frase").click();
 };

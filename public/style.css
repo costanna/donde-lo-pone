@@ -227,6 +227,14 @@ mark {
   font-weight: 700;
 }
 
+#citas .copiar {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.75rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 #ejemplos button {
   display: block;
   margin-bottom: 8px;

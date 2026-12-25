@@ -25,6 +25,9 @@ const TEXTOS = {
     grupoArticulos: "Artículos",
     grupoDisposiciones: "Disposiciones",
     grupoSueldos: "Sueldos",
+    copiar: "Copiar cita",
+    copiada: "Copiada",
+    noCopiada: "No se ha podido copiar",
   },
   ca: {
     lema: "Pregunta pel teu conveni i t'ensenya la frase",
@@ -52,6 +55,9 @@ const TEXTOS = {
     grupoArticulos: "Articles",
     grupoDisposiciones: "Disposicions",
     grupoSueldos: "Sous",
+    copiar: "Copiar la cita",
+    copiada: "Copiada",
+    noCopiada: "No s'ha pogut copiar",
   },
   en: {
     lema: "Ask about your collective agreement and see the exact sentence",
@@ -79,5 +85,8 @@ const TEXTOS = {
     grupoArticulos: "Articles",
     grupoDisposiciones: "Provisions",
     grupoSueldos: "Salaries",
+    copiar: "Copy quote",
+    copiada: "Copied",
+    noCopiada: "Could not copy",
   },
 };
