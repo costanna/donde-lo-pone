@@ -51,7 +51,7 @@ Los tests no llaman al modelo. `scripts/evaluar.py` sí: pasa 16 preguntas (norm
 
 - Los sueldos salen de las tablas de 2026 y 2027 ([BOE-A-2026-9024](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9024)). Si hay una revisión posterior, hay que volver a descargar.
 - No es asesoramiento legal.
-- 50 preguntas al día y unas dos por minuto, por la cuota del plan gratuito del modelo.
+- 50 preguntas al día y unas dos por minuto, por la cuota del plan gratuito del modelo. Una pregunta repetida sale de la respuesta guardada y no cuenta.
 
 ---
 

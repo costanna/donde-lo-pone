@@ -24,3 +24,4 @@ El articulado, desde el capítulo preliminar hasta las disposiciones finales, y 
 8. La respuesta sale en el idioma elegido (castellano, catalán o inglés). Las citas se quedan en castellano, que es el texto oficial.
 9. Una pregunta tiene entre 5 y 300 caracteres.
 10. Como mucho 50 preguntas al día en total, para no agotar el plan gratuito del modelo.
+11. Una respuesta encontrada se reutiliza durante 7 días, sin pasar del cambio de año, para la misma pregunta e idioma. No llama al modelo ni cuenta para el cupo. De la pregunta solo se guarda un resumen (hash).

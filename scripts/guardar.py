@@ -19,6 +19,12 @@ CREATE TABLE fragmentos (
     busqueda tsvector GENERATED ALWAYS AS (to_tsvector('spanish', titulo || ' ' || texto)) STORED
 );
 CREATE INDEX fragmentos_busqueda ON fragmentos USING gin (busqueda);
+DROP TABLE IF EXISTS respuestas;
+CREATE TABLE respuestas (
+    clave text PRIMARY KEY,
+    respuesta jsonb NOT NULL,
+    creada timestamptz NOT NULL DEFAULT now()
+);
 CREATE TABLE IF NOT EXISTS uso (
     dia date PRIMARY KEY,
     total int NOT NULL
