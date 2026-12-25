@@ -12,7 +12,7 @@ from responder import responder
 
 load_dotenv()
 
-PREGUNTAS_AL_DIA = 200
+PREGUNTAS_AL_DIA = 50
 
 SUMAR_USO = """
 INSERT INTO uso (dia, total) VALUES (current_date, 1)

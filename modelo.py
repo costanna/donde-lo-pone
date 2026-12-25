@@ -2,6 +2,10 @@ import json
 import os
 
 import httpx
+import truststore
+
+# Usa los certificados del sistema: algunos antivirus firman el tráfico HTTPS con el suyo
+truststore.inject_into_ssl()
 
 URL = "https://api.groq.com/openai/v1/chat/completions"
 
@@ -41,14 +45,27 @@ def pedir_json(instrucciones, mensaje):
         },
         timeout=30,
     )
+    # Cuando el modelo se niega contesta en texto normal y Groq devuelve este error
+    if respuesta.status_code == 400 and "json_validate_failed" in respuesta.text:
+        return {}
     respuesta.raise_for_status()
     contenido = respuesta.json()["choices"][0]["message"]["content"]
-    return json.loads(contenido)
+    datos = json.loads(contenido)
+    if not isinstance(datos, dict):
+        raise ValueError("El modelo no ha devuelto un objeto JSON")
+    return datos
 
 
 def sacar_terminos(pregunta):
     datos = pedir_json(INSTRUCCIONES_TERMINOS, pregunta)
-    return datos.get("terminos", [])
+    terminos = datos.get("terminos")
+    if not isinstance(terminos, list):
+        return []
+
+    textos = []
+    for termino in terminos:
+        textos.append(str(termino))
+    return textos
 
 
 def redactar(pregunta, fragmentos, idioma):

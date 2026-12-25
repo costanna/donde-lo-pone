@@ -10,7 +10,7 @@ from responder import responder
 load_dotenv()
 
 # El plan gratuito del modelo limita las peticiones por minuto
-PAUSA_SEGUNDOS = 20
+PAUSA_SEGUNDOS = 60
 
 
 def evaluar():
@@ -49,7 +49,7 @@ def evaluar():
         time.sleep(PAUSA_SEGUNDOS)
 
     print(f"Búsqueda: {aciertos_busqueda} de {busquedas}")
-    print(f"Respuesta: {aciertos_respuesta} de {len(preguntas)}")
+    print(f"Cita el artículo esperado o dice que no lo sabe: {aciertos_respuesta} de {len(preguntas)}")
 
 
 if __name__ == "__main__":

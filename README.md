@@ -1,0 +1,62 @@
+# Pregunta al convenio
+
+[English version](#ask-the-agreement)
+
+Preguntas en castellano, catalán o inglés sobre el XIX Convenio colectivo estatal de consultoría y tecnologías de la información. Cada respuesta lleva la cita del artículo, con el fragmento subrayado en el texto oficial. Si no puede citar, contesta «no lo sé».
+
+Python, FastAPI, PostgreSQL y un modelo en Groq. La pantalla es HTML, CSS y JavaScript sin librerías, con modo oscuro.
+
+![Modo claro](docs/capturas/claro.png)
+
+![Modo oscuro](docs/capturas/oscuro.png)
+
+## Cómo funciona
+
+1. El modelo saca de la pregunta unas palabras en castellano.
+2. PostgreSQL busca los trozos de artículos que las contienen.
+3. El modelo redacta la respuesta usando solo esos trozos y copia las frases en las que se apoya.
+4. El código comprueba que cada frase está en el texto. Si ninguna lo está, no se enseña la respuesta.
+
+Las reglas están en [docs/spec.md](docs/spec.md) y las decisiones en [docs/adr](docs/adr).
+
+## Arrancar
+
+Hace falta Python 3.12, Docker y una [clave de Groq](https://console.groq.com/keys) en `GROQ_API_KEY`, dentro de `.env`.
+
+```
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+docker compose up -d
+python guardar.py
+uvicorn app:app
+```
+
+Abre http://localhost:8000.
+
+## Tests y evaluación
+
+```
+pytest
+python evaluar.py
+```
+
+Con `openai/gpt-oss-120b`, las 16 preguntas salieron bien: las 10 normales citan el artículo esperado y las 6 restantes contestan «no lo sé».
+
+Los tests no llaman al modelo. `evaluar.py` sí: pasa 16 preguntas (normales, fuera de tema y con trampa) y cuenta por separado si la búsqueda encuentra el artículo y si la respuesta lo cita (o dice «no lo sé» cuando toca). No juzga si la redacción es correcta. Tarda unos minutos por los límites del plan gratuito.
+
+## Límites
+
+- No incluye los anexos, así que no sabe de sueldos. Los importes de dietas o teletrabajo son los del texto de abril de 2025.
+- No es asesoramiento legal.
+- 50 preguntas al día, por la cuota del plan gratuito del modelo.
+
+---
+
+# Ask the agreement
+
+Ask questions in Spanish, Catalan or English about Spain's collective agreement for IT and consulting companies. Every answer quotes the article, with the passage highlighted in the official text. If it cannot quote, it says it does not know.
+
+Python, FastAPI, PostgreSQL and a model served by Groq. The front end is plain HTML, CSS and JavaScript, with a dark mode.
+
+The model turns the question into Spanish search words, PostgreSQL full-text search finds the passages, the model writes an answer from them, and the code checks that every quote appears word for word in the source. Setup and tests are the commands above.

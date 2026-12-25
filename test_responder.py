@@ -24,6 +24,11 @@ def test_rechaza_una_fuente_que_no_se_ha_recuperado():
     assert validar_citas(citas, FRAGMENTOS) == []
 
 
+def test_aguanta_citas_con_otra_forma():
+    assert validar_citas(["texto suelto"], FRAGMENTOS) == []
+    assert validar_citas(None, FRAGMENTOS) == []
+
+
 def test_rechaza_una_cita_demasiado_corta():
     citas = [{"fuente": 1, "texto": "23 días"}]
 

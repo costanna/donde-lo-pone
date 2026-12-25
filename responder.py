@@ -25,7 +25,12 @@ def encontrar_literal(cita, texto):
 
 def validar_citas(citas, fragmentos):
     validas = []
+    if not isinstance(citas, list):
+        return validas
+
     for cita in citas:
+        if not isinstance(cita, dict):
+            continue
         numero = cita.get("fuente")
         texto = str(cita.get("texto", "")).strip()
         if not isinstance(numero, int) or numero < 1 or numero > len(fragmentos):

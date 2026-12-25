@@ -3,4 +3,5 @@ uvicorn==0.*
 psycopg[binary]==3.*
 httpx==0.*
 python-dotenv==1.*
+truststore==0.*
 pytest
