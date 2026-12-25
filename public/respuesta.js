@@ -4,6 +4,9 @@ const crearFila = (tipo, valores) => {
   for (const valor of valores) {
     const celda = document.createElement(tipo);
     celda.textContent = valor;
+    if (tipo === "th") {
+      celda.scope = "col";
+    }
     fila.append(celda);
   }
   return fila;
@@ -24,6 +27,8 @@ const pintarTabla = (filas, cita) => {
 
   const contenedor = document.createElement("div");
   contenedor.className = "tabla";
+  // En móvil la tabla se desplaza de lado y sin esto no se puede con el teclado
+  contenedor.tabIndex = 0;
   contenedor.append(tabla);
   apartadoTexto.replaceChildren(contenedor);
 };

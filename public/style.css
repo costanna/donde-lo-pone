@@ -51,6 +51,7 @@ button {
 }
 
 button:focus-visible,
+.tabla:focus-visible,
 input:focus-visible,
 select:focus-visible {
   outline: 3px solid var(--boli);
