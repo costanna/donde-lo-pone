@@ -1,10 +1,13 @@
 import json
 import re
 
-from buscar import buscar
+from buscar import buscar, buscar_por_titulo
 from modelo import redactar, sacar_terminos
 
 LONGITUD_MINIMA_CITA = 20
+
+# La única subida de nivel que el convenio fija por tiempo
+SUBIDA_POR_TIEMPO = "Disposición adicional séptima"
 
 with open("datos/convenio.json", encoding="utf-8") as archivo:
     ARTICULOS = {articulo["id"]: articulo for articulo in json.load(archivo)}
@@ -58,6 +61,10 @@ def responder(pregunta, idioma):
     fragmentos = buscar(terminos)
     if not fragmentos:
         return NO_LO_SE
+
+    # La búsqueda la trae, pero el modelo a veces la ignora si no va la primera
+    if "ascensos" in terminos:
+        fragmentos = buscar_por_titulo(SUBIDA_POR_TIEMPO) + fragmentos
 
     datos = redactar(pregunta, fragmentos, idioma)
     citas = validar_citas(datos.get("citas", []), fragmentos)

@@ -19,6 +19,9 @@ Son entre 2 y 6 palabras o expresiones cortas en castellano, como las escribirí
 para buscar el artículo que la contesta. No uses palabras genéricas como "convenio" o "empresa".
 Si preguntan cuánto se cobra, incluye "tablas salariales". Si además el puesto es de programación
 o desarrollo, incluye "desarrollo de software".
+Si preguntan por subir de nivel, grupo o categoría, usa "ascensos", "promoción", "encuadradas",
+"tres años" y "antigüedad".
+Si preguntan por junior, mid o senior, usa "grupos profesionales", "niveles" y "experiencia".
 """
 
 INSTRUCCIONES_RESPUESTA = """
@@ -27,6 +30,14 @@ Devuelve JSON con esta forma:
 {"respuesta": "...", "citas": [{"fuente": 1, "texto": "..."}]}
 - "respuesta" va en IDIOMA, en dos a cinco frases sencillas.
 - "texto" es un trozo copiado letra por letra de la fuente, en castellano, sin traducir ni resumir.
+- Si preguntan cuándo se sube de nivel o de sueldo, empieza por las fuentes que fijen un plazo,
+  diciendo a qué área, grupo y nivel afecta. Después, lo que depende de la empresa y la antigüedad.
+  No deduzcas fechas de subida de las tablas salariales.
+  No des por hecho el grupo ni el nivel de quien pregunta: escribe "si estás en...". Termina
+  diciendo que el resto de ascensos dependen de la empresa (formación, méritos y experiencia).
+- Solo si preguntan por junior, mid o senior: el convenio no usa esas palabras. Que no salgan no significa que no puedas
+  contestar: empieza la respuesta diciendo que el convenio no usa esas palabras, explica qué experiencia y autonomía tiene cada nivel según las fuentes, cita
+  una de esas frases y no digas a qué nivel corresponde cada palabra.
 - Si un importe cambia según el año, da el que corresponde a la fecha de hoy.
 - Un sueldo depende del área, el grupo y el nivel. Si la pregunta no los dice todos, da las
   opciones que encajen o explica cuál falta. Un programador está en el área 3.

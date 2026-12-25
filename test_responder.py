@@ -50,3 +50,20 @@ def test_sin_articulos_no_se_llama_al_modelo(monkeypatch):
     monkeypatch.setattr(responder, "buscar", lambda terminos: [])
 
     assert responder.responder("¿Hay unicornios?", "es") == responder.NO_LO_SE
+
+
+def test_al_preguntar_por_ascensos_la_subida_por_tiempo_va_la_primera(monkeypatch):
+    recibidos = []
+
+    def redactar_de_prueba(pregunta, fragmentos, idioma):
+        recibidos.extend(fragmentos)
+        return {"respuesta": "", "citas": []}
+
+    monkeypatch.setattr(responder, "sacar_terminos", lambda pregunta: ["ascensos"])
+    monkeypatch.setattr(responder, "buscar", lambda terminos: FRAGMENTOS)
+    monkeypatch.setattr(responder, "buscar_por_titulo", lambda comienzo: [{"titulo": comienzo}])
+    monkeypatch.setattr(responder, "redactar", redactar_de_prueba)
+
+    responder.responder("¿Cuándo me suben?", "es")
+
+    assert recibidos[0]["titulo"] == responder.SUBIDA_POR_TIEMPO
