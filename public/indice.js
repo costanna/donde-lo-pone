@@ -38,6 +38,8 @@ const abrirEnlace = () => {
   const enlace = location.hash.replace("#", "");
   const apartado = apartados.find((uno) => crearEnlace(uno.numero) === enlace);
   if (apartado) {
+    nota.hidden = true;
+    estado.textContent = "";
     mostrarApartado(apartado);
     apartadoTitulo.scrollIntoView({ block: "nearest" });
   }
