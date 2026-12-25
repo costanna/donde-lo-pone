@@ -22,6 +22,9 @@ const TEXTOS = {
     base: "Salario base 2026",
     plus: "Plus convenio 2026",
     total2027: "Total 2027",
+    grupoArticulos: "Artículos",
+    grupoDisposiciones: "Disposiciones",
+    grupoSueldos: "Sueldos",
   },
   ca: {
     lema: "Pregunta pel teu conveni i t'ensenya la frase",
@@ -46,6 +49,9 @@ const TEXTOS = {
     base: "Salari base 2026",
     plus: "Plus conveni 2026",
     total2027: "Total 2027",
+    grupoArticulos: "Articles",
+    grupoDisposiciones: "Disposicions",
+    grupoSueldos: "Sous",
   },
   en: {
     lema: "Ask about your collective agreement and see the exact sentence",
@@ -70,5 +76,8 @@ const TEXTOS = {
     base: "Base salary 2026",
     plus: "Agreement bonus 2026",
     total2027: "Total 2027",
+    grupoArticulos: "Articles",
+    grupoDisposiciones: "Provisions",
+    grupoSueldos: "Salaries",
   },
 };

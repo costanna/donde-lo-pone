@@ -34,6 +34,16 @@ const etiquetaCorta = (numero) => {
   return DISPOSICIONES[partes[1]] + (ORDINALES.indexOf(partes[2]) + 1);
 };
 
+const grupoDe = (numero) => {
+  if (numero.startsWith("Artículo ")) {
+    return "grupoArticulos";
+  }
+  if (numero.startsWith("Anexo")) {
+    return "grupoSueldos";
+  }
+  return "grupoDisposiciones";
+};
+
 const crearFila = (tipo, valores) => {
   const fila = document.createElement("tr");
   for (const valor of valores) {
@@ -85,29 +95,11 @@ const mostrarApartado = (apartado, cita) => {
     pintarTexto(apartado.texto, cita);
   }
 
-  for (const boton of pestanas.children) {
+  for (const boton of pestanas.querySelectorAll("button")) {
     boton.setAttribute("aria-current", boton.dataset.id === String(apartado.id));
   }
   const actual = pestanas.querySelector('[aria-current="true"]');
   pestanas.scrollTop = actual.offsetTop - pestanas.offsetTop - pestanas.clientHeight / 2;
-};
-
-// En pantallas anchas la nota baja hasta la altura de la frase subrayada
-const colocarNota = () => {
-  nota.style.marginTop = "0";
-  nota.classList.remove("unida");
-
-  const marca = apartadoTexto.querySelector("mark, tr.citada");
-  const esAncha = window.matchMedia("(min-width: 801px)").matches;
-  if (nota.hidden || !marca || !esAncha) {
-    return;
-  }
-
-  const distancia = marca.getBoundingClientRect().top - nota.getBoundingClientRect().top;
-  if (distancia > 0) {
-    nota.style.marginTop = distancia + "px";
-    nota.classList.add("unida");
-  }
 };
 
 const crearCita = (cita) => {
@@ -121,7 +113,6 @@ const crearCita = (cita) => {
     boton.setAttribute("aria-pressed", "true");
     const apartado = apartados.find((uno) => uno.id === cita.id);
     mostrarApartado(apartado, cita.texto);
-    colocarNota();
     apartadoTexto.querySelector("mark, tr.citada")?.scrollIntoView({ block: "nearest" });
   });
 
@@ -158,7 +149,17 @@ const cargarConvenio = async () => {
     return;
   }
 
+  let grupoAnterior = "";
   for (const apartado of apartados) {
+    const grupo = grupoDe(apartado.numero);
+    if (grupo !== grupoAnterior) {
+      const rotulo = document.createElement("p");
+      rotulo.dataset.texto = grupo;
+      rotulo.textContent = TEXTOS[idioma][grupo];
+      pestanas.append(rotulo);
+      grupoAnterior = grupo;
+    }
+
     const boton = document.createElement("button");
     boton.type = "button";
     boton.dataset.id = apartado.id;
@@ -226,7 +227,6 @@ const pintarTextos = () => {
 };
 
 formulario.addEventListener("submit", preguntar);
-window.addEventListener("resize", colocarNota);
 
 for (const boton of document.querySelectorAll("#ejemplos button")) {
   boton.addEventListener("click", () => {
@@ -254,7 +254,7 @@ selectorIdioma.addEventListener("change", () => {
   estado.textContent = "";
   vistaApartado.hidden = true;
   portada.hidden = false;
-  for (const boton of pestanas.children) {
+  for (const boton of pestanas.querySelectorAll("button")) {
     boton.setAttribute("aria-current", "false");
   }
   pintarTextos();

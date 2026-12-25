@@ -198,7 +198,6 @@ mark {
 }
 
 #nota {
-  position: relative;
   margin-bottom: 28px;
   padding-top: 10px;
   border-top: 3px solid var(--boli);
@@ -271,10 +270,17 @@ tr.citada {
   top: 8px;
   display: flex;
   flex-direction: column;
-  width: 52px;
+  width: 84px;
   max-height: calc(100vh - 16px);
   overflow-y: auto;
   scrollbar-width: none;
+}
+
+#pestanas p {
+  margin: 10px 0 4px 4px;
+  color: var(--tenue);
+  font-size: 0.65rem;
+  font-weight: 700;
 }
 
 #pestanas button {
@@ -302,18 +308,6 @@ footer {
   font-size: 0.85rem;
 }
 
-@media (min-width: 801px) {
-  /* La raya que une la nota del margen con el subrayado */
-  #nota.unida::after {
-    content: "";
-    position: absolute;
-    top: -3px;
-    left: 100%;
-    width: 64px;
-    border-top: 3px solid var(--boli);
-  }
-}
-
 @media (max-width: 800px) {
   main {
     flex-direction: column-reverse;
@@ -339,6 +333,11 @@ footer {
     flex-direction: row;
     width: auto;
     overflow-x: auto;
+  }
+
+  #pestanas p {
+    align-self: center;
+    margin: 0 6px;
   }
 
   #pestanas button,
