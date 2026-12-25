@@ -1,9 +1,11 @@
 import hashlib
+import os
 
 import psycopg
 from psycopg.types.json import Jsonb
 
 from base_datos import conectar
+from modelo import INSTRUCCIONES_RESPUESTA, INSTRUCCIONES_TERMINOS
 
 # Las respuestas dependen de la fecha (los sueldos cambian de año), por eso caducan
 LEER = """
@@ -22,7 +24,10 @@ ON CONFLICT (clave) DO UPDATE SET respuesta = EXCLUDED.respuesta, creada = now()
 def calcular_clave(pregunta, idioma):
     # Se guarda un resumen de la pregunta, no lo que ha escrito la persona
     palabras = pregunta.lower().split()
-    texto = idioma + ":" + " ".join(palabras)
+    # Con las instrucciones y el modelo dentro, al cambiarlos no sirven las respuestas viejas
+    instrucciones = INSTRUCCIONES_TERMINOS + INSTRUCCIONES_RESPUESTA
+    modelo = os.environ.get("GROQ_MODEL", "")
+    texto = modelo + instrucciones + idioma + ":" + " ".join(palabras)
     return hashlib.sha256(texto.encode("utf-8")).hexdigest()
 
 
