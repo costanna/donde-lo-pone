@@ -30,7 +30,7 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 docker compose up -d
-python guardar.py
+python -m scripts.guardar
 uvicorn app:app
 ```
 
@@ -40,12 +40,12 @@ Abre http://localhost:8000.
 
 ```
 pytest
-python evaluar.py
+python -m scripts.evaluar
 ```
 
 Con `openai/gpt-oss-120b`, las 16 preguntas salieron bien: las 11 normales citan el apartado esperado y las 5 restantes contestan «aquí no lo pone».
 
-Los tests no llaman al modelo. `evaluar.py` sí: pasa 16 preguntas (normales, fuera de tema y con trampa) y cuenta por separado si la búsqueda encuentra el artículo y si la respuesta lo cita (o dice «aquí no lo pone» cuando toca). No juzga si la redacción es correcta. Tarda más de un cuarto de hora por los límites del plan gratuito y gasta buena parte de la cuota diaria, la misma que usa la aplicación.
+Los tests no llaman al modelo. `scripts/evaluar.py` sí: pasa 16 preguntas (normales, fuera de tema y con trampa) y cuenta por separado si la búsqueda encuentra el artículo y si la respuesta lo cita (o dice «aquí no lo pone» cuando toca). No juzga si la redacción es correcta. Tarda más de un cuarto de hora por los límites del plan gratuito y gasta buena parte de la cuota diaria, la misma que usa la aplicación.
 
 ## Límites
 

@@ -1,4 +1,4 @@
-from guardar import TAMANO_MAXIMO, trocear
+from scripts.guardar import TAMANO_MAXIMO, trocear
 
 
 def test_trocear_no_pierde_parrafos():

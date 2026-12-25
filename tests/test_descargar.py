@@ -1,4 +1,4 @@
-from descargar import separar_articulos, separar_tablas
+from scripts.descargar import separar_articulos, separar_tablas
 
 XML = """<documento><texto>
 <p class="articulo">Primero.</p>

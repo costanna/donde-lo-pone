@@ -10,4 +10,4 @@ Antes de buscar, el modelo convierte la pregunta en unas pocas palabras en caste
 
 ## Consecuencias
 
-No hace falta un proveedor de embeddings ni una base de datos vectorial. A cambio, cada pregunta gasta dos llamadas al modelo, y si las palabras elegidas no aparecen en el artículo, la búsqueda no lo encuentra. `evaluar.py` mide la búsqueda por separado para ver cuándo pasa.
+No hace falta un proveedor de embeddings ni una base de datos vectorial. A cambio, cada pregunta gasta dos llamadas al modelo, y si las palabras elegidas no aparecen en el artículo, la búsqueda no lo encuentra. `scripts/evaluar.py` mide la búsqueda por separado para ver cuándo pasa.

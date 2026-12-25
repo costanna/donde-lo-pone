@@ -20,7 +20,7 @@ El articulado, desde el capítulo preliminar hasta las disposiciones finales, y 
 4. Un fragmento de menos de 20 caracteres no vale como cita.
 5. Si ninguna cita cumple las reglas 2 a 4, la respuesta es «aquí no lo pone».
 6. Si la búsqueda no encuentra ningún artículo, la respuesta es «aquí no lo pone» y no se llama al modelo para redactar.
-7. Un sueldo depende del área, el grupo y el nivel. Si la pregunta no los dice, la respuesta da las opciones o explica qué falta. Esta regla se comprueba con `evaluar.py`, no con un test.
+7. Un sueldo depende del área, el grupo y el nivel. Si la pregunta no los dice, la respuesta da las opciones o explica qué falta. Esta regla se comprueba con `scripts/evaluar.py`, no con un test.
 8. La respuesta sale en el idioma elegido (castellano, catalán o inglés). Las citas se quedan en castellano, que es el texto oficial.
 9. Una pregunta tiene entre 5 y 300 caracteres.
 10. Como mucho 50 preguntas al día en total, para no agotar el plan gratuito del modelo.
