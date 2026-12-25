@@ -27,6 +27,22 @@ const grupoDe = (numero) => {
   return "grupoDisposiciones";
 };
 
+// "Anexo I, Área 3" pasa a "anexo-i-area-3", sin tildes para que el enlace se lea bien
+const crearEnlace = (numero) => {
+  const sinTildes = numero.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "");
+  const sinComas = sinTildes.replaceAll(",", "");
+  return sinComas.replaceAll(" ", "-");
+};
+
+const abrirEnlace = () => {
+  const enlace = location.hash.replace("#", "");
+  const apartado = apartados.find((uno) => crearEnlace(uno.numero) === enlace);
+  if (apartado) {
+    mostrarApartado(apartado);
+    apartadoTitulo.scrollIntoView({ block: "nearest" });
+  }
+};
+
 const cargarConvenio = async () => {
   try {
     const contestacion = await fetch("/api/convenio");
@@ -64,4 +80,5 @@ const cargarConvenio = async () => {
     });
     pestanas.append(boton);
   }
+  abrirEnlace();
 };

@@ -68,6 +68,7 @@ const pintarTextos = () => {
 };
 
 formulario.addEventListener("submit", preguntar);
+window.addEventListener("hashchange", abrirEnlace);
 
 for (const boton of document.querySelectorAll("#ejemplos button")) {
   boton.addEventListener("click", () => {
@@ -95,6 +96,7 @@ selectorIdioma.addEventListener("change", () => {
   estado.textContent = "";
   vistaApartado.hidden = true;
   portada.hidden = false;
+  history.replaceState(null, "", location.pathname);
   for (const boton of pestanas.querySelectorAll("button")) {
     boton.setAttribute("aria-current", "false");
   }

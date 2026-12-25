@@ -43,6 +43,7 @@ const mostrarApartado = (apartado, cita) => {
   portada.hidden = true;
   vistaApartado.hidden = false;
   apartadoTitulo.textContent = apartado.titulo;
+  history.replaceState(null, "", "#" + crearEnlace(apartado.numero));
 
   if (apartado.filas) {
     pintarTabla(apartado.filas, cita);
