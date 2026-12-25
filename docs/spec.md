@@ -1,4 +1,4 @@
-# Pregunta al convenio: reglas
+# ¿Dónde lo pone?: reglas
 
 Aplicación para preguntar sobre el XIX Convenio colectivo estatal de empresas de consultoría, tecnologías de la información y estudios de mercado y de la opinión pública ([BOE-A-2025-7766](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7766)).
 
@@ -18,8 +18,8 @@ El articulado, desde el capítulo preliminar hasta las disposiciones finales, y 
 2. La cita tiene que salir de un artículo que la búsqueda haya recuperado para esa pregunta.
 3. El fragmento tiene que aparecer literalmente en ese artículo. Solo se perdonan las diferencias de espacios, saltos de línea y mayúsculas.
 4. Un fragmento de menos de 20 caracteres no vale como cita.
-5. Si ninguna cita cumple las reglas 2 a 4, la respuesta es «no lo sé».
-6. Si la búsqueda no encuentra ningún artículo, la respuesta es «no lo sé» y no se llama al modelo para redactar.
+5. Si ninguna cita cumple las reglas 2 a 4, la respuesta es «aquí no lo pone».
+6. Si la búsqueda no encuentra ningún artículo, la respuesta es «aquí no lo pone» y no se llama al modelo para redactar.
 7. Un sueldo depende del área, el grupo y el nivel. Si la pregunta no los dice, la respuesta da las opciones o explica qué falta. Esta regla se comprueba con `evaluar.py`, no con un test.
 8. La respuesta sale en el idioma elegido (castellano, catalán o inglés). Las citas se quedan en castellano, que es el texto oficial.
 9. Una pregunta tiene entre 5 y 300 caracteres.

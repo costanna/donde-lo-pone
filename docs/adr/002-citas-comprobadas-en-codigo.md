@@ -6,7 +6,7 @@ Un modelo puede escribir una cita que suena bien y no está en el texto.
 
 ## Decisión
 
-El modelo devuelve JSON con el número de la fuente y el fragmento. El código busca ese fragmento en la fuente, sin fiarse de lo que diga el modelo, y enseña el texto del convenio, no el del modelo. Si no queda ninguna cita, la respuesta es «no lo sé».
+El modelo devuelve JSON con el número de la fuente y el fragmento. El código busca ese fragmento en la fuente, sin fiarse de lo que diga el modelo, y enseña el texto del convenio, no el del modelo. Si no queda ninguna cita, la respuesta es «aquí no lo pone».
 
 ## Consecuencias
 
