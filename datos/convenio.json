@@ -345,42 +345,608 @@
   "numero": "Anexo I, Área 1",
   "titulo": "Anexo I, Área 1. Tablas salariales (sueldos) 2026 y 2027. Actividades de gestión y administración de medios y procesos, y actividades de administración interna",
   "texto": "Área 1, grupo A, nivel 1: en 2026, 22.557,27 euros brutos al año (salario base 19.997,34 y plus convenio 2.559,93); en 2027, 23.233,99 euros.\nÁrea 1, grupo B, nivel 1: en 2026, 20.635,33 euros brutos al año (salario base 18.555,85 y plus convenio 2.079,48); en 2027, 21.254,39 euros.\nÁrea 1, grupo B, nivel 2: en 2026, 18.658,93 euros brutos al año (salario base 16.650,25 y plus convenio 2.008,68); en 2027, 19.218,70 euros.\nÁrea 1, grupo C, nivel 1: en 2026, 17.654,00 euros brutos al año (salario base 15.337,80 y plus convenio 2.316,20); en 2027, 18.183,62 euros.\nÁrea 1, grupo C, nivel 2: en 2026, 17.574,00 euros brutos al año (salario base 15.025,77 y plus convenio 2.548,23); en 2027, 18.101,22 euros.\nÁrea 1, grupo C, nivel 3: en 2026, 17.494,00 euros brutos al año (salario base 14.815,66 y plus convenio 2.678,34); en 2027, 18.018,82 euros.\nÁrea 1, grupo D, nivel 1: en 2026, 17.414,00 euros brutos al año (salario base 14.850,66 y plus convenio 2.563,34); en 2027, 17.936,42 euros.\nÁrea 1, grupo D, nivel 2: en 2026, 17.334,00 euros brutos al año (salario base 14.780,70 y plus convenio 2.553,30); en 2027, 17.854,02 euros.\nÁrea 1, grupo D, nivel 3: en 2026, 17.254,00 euros brutos al año (salario base 14.598,61 y plus convenio 2.655,39); en 2027, 17.771,62 euros.\nÁrea 1, grupo E, nivel 1: en 2026, 17.174,00 euros brutos al año (salario base 14.074,09 y plus convenio 3.099,91); en 2027, 17.689,22 euros.\nÁrea 1, grupo E, nivel 2: en 2026, 17.094,00 euros brutos al año (salario base 13.981,19 y plus convenio 3.112,81); en 2027, 17.606,82 euros.",
+  "filas": [
+   {
+    "puesto": "Área 1, grupo A, nivel 1",
+    "base_2026": "19.997,34",
+    "plus_2026": "2.559,93",
+    "total_2026": "22.557,27",
+    "total_2027": "23.233,99",
+    "linea": "Área 1, grupo A, nivel 1: en 2026, 22.557,27 euros brutos al año (salario base 19.997,34 y plus convenio 2.559,93); en 2027, 23.233,99 euros."
+   },
+   {
+    "puesto": "Área 1, grupo B, nivel 1",
+    "base_2026": "18.555,85",
+    "plus_2026": "2.079,48",
+    "total_2026": "20.635,33",
+    "total_2027": "21.254,39",
+    "linea": "Área 1, grupo B, nivel 1: en 2026, 20.635,33 euros brutos al año (salario base 18.555,85 y plus convenio 2.079,48); en 2027, 21.254,39 euros."
+   },
+   {
+    "puesto": "Área 1, grupo B, nivel 2",
+    "base_2026": "16.650,25",
+    "plus_2026": "2.008,68",
+    "total_2026": "18.658,93",
+    "total_2027": "19.218,70",
+    "linea": "Área 1, grupo B, nivel 2: en 2026, 18.658,93 euros brutos al año (salario base 16.650,25 y plus convenio 2.008,68); en 2027, 19.218,70 euros."
+   },
+   {
+    "puesto": "Área 1, grupo C, nivel 1",
+    "base_2026": "15.337,80",
+    "plus_2026": "2.316,20",
+    "total_2026": "17.654,00",
+    "total_2027": "18.183,62",
+    "linea": "Área 1, grupo C, nivel 1: en 2026, 17.654,00 euros brutos al año (salario base 15.337,80 y plus convenio 2.316,20); en 2027, 18.183,62 euros."
+   },
+   {
+    "puesto": "Área 1, grupo C, nivel 2",
+    "base_2026": "15.025,77",
+    "plus_2026": "2.548,23",
+    "total_2026": "17.574,00",
+    "total_2027": "18.101,22",
+    "linea": "Área 1, grupo C, nivel 2: en 2026, 17.574,00 euros brutos al año (salario base 15.025,77 y plus convenio 2.548,23); en 2027, 18.101,22 euros."
+   },
+   {
+    "puesto": "Área 1, grupo C, nivel 3",
+    "base_2026": "14.815,66",
+    "plus_2026": "2.678,34",
+    "total_2026": "17.494,00",
+    "total_2027": "18.018,82",
+    "linea": "Área 1, grupo C, nivel 3: en 2026, 17.494,00 euros brutos al año (salario base 14.815,66 y plus convenio 2.678,34); en 2027, 18.018,82 euros."
+   },
+   {
+    "puesto": "Área 1, grupo D, nivel 1",
+    "base_2026": "14.850,66",
+    "plus_2026": "2.563,34",
+    "total_2026": "17.414,00",
+    "total_2027": "17.936,42",
+    "linea": "Área 1, grupo D, nivel 1: en 2026, 17.414,00 euros brutos al año (salario base 14.850,66 y plus convenio 2.563,34); en 2027, 17.936,42 euros."
+   },
+   {
+    "puesto": "Área 1, grupo D, nivel 2",
+    "base_2026": "14.780,70",
+    "plus_2026": "2.553,30",
+    "total_2026": "17.334,00",
+    "total_2027": "17.854,02",
+    "linea": "Área 1, grupo D, nivel 2: en 2026, 17.334,00 euros brutos al año (salario base 14.780,70 y plus convenio 2.553,30); en 2027, 17.854,02 euros."
+   },
+   {
+    "puesto": "Área 1, grupo D, nivel 3",
+    "base_2026": "14.598,61",
+    "plus_2026": "2.655,39",
+    "total_2026": "17.254,00",
+    "total_2027": "17.771,62",
+    "linea": "Área 1, grupo D, nivel 3: en 2026, 17.254,00 euros brutos al año (salario base 14.598,61 y plus convenio 2.655,39); en 2027, 17.771,62 euros."
+   },
+   {
+    "puesto": "Área 1, grupo E, nivel 1",
+    "base_2026": "14.074,09",
+    "plus_2026": "3.099,91",
+    "total_2026": "17.174,00",
+    "total_2027": "17.689,22",
+    "linea": "Área 1, grupo E, nivel 1: en 2026, 17.174,00 euros brutos al año (salario base 14.074,09 y plus convenio 3.099,91); en 2027, 17.689,22 euros."
+   },
+   {
+    "puesto": "Área 1, grupo E, nivel 2",
+    "base_2026": "13.981,19",
+    "plus_2026": "3.112,81",
+    "total_2026": "17.094,00",
+    "total_2027": "17.606,82",
+    "linea": "Área 1, grupo E, nivel 2: en 2026, 17.094,00 euros brutos al año (salario base 13.981,19 y plus convenio 3.112,81); en 2027, 17.606,82 euros."
+   }
+  ],
   "id": 58
  },
  {
   "numero": "Anexo I, Área 2",
   "titulo": "Anexo I, Área 2. Tablas salariales (sueldos) 2026 y 2027. Actividades relacionadas con la atención al usuario, interno y externo",
   "texto": "Área 2, grupo A, nivel 1: en 2026, 22.913,55 euros brutos al año (salario base 20.175,48 y plus convenio 2.738,07); en 2027, 23.600,95 euros.\nÁrea 2, grupo B, nivel 1: en 2026, 20.989,05 euros brutos al año (salario base 18.732,71 y plus convenio 2.256,34); en 2027, 21.618,72 euros.\nÁrea 2, grupo B, nivel 2: en 2026, 19.040,49 euros brutos al año (salario base 16.841,04 y plus convenio 2.199,45); en 2027, 19.611,70 euros.\nÁrea 2, grupo C, nivel 1: en 2026, 17.867,28 euros brutos al año (salario base 15.337,68 y plus convenio 2.529,60); en 2027, 18.403,30 euros.\nÁrea 2, grupo C, nivel 2: en 2026, 17.574,00 euros brutos al año (salario base 14.867,47 y plus convenio 2.706,53); en 2027, 18.101,22 euros.\nÁrea 2, grupo C, nivel 3: en 2026, 17.494,00 euros brutos al año (salario base 14.677,47 y plus convenio 2.816,53); en 2027, 18.018,82 euros.\nÁrea 2, grupo D, nivel 1: en 2026, 17.414,00 euros brutos al año (salario base 14.728,77 y plus convenio 2.685,23); en 2027, 17.936,42 euros.\nÁrea 2, grupo D, nivel 2: en 2026, 17.334,00 euros brutos al año (salario base 14.676,70 y plus convenio 2.657,30); en 2027, 17.854,02 euros.\nÁrea 2, grupo D, nivel 3: en 2026, 17.254,00 euros brutos al año (salario base 14.515,79 y plus convenio 2.738,21); en 2027, 17.771,62 euros.\nÁrea 2, grupo E, nivel 1: en 2026, 17.174,00 euros brutos al año (salario base 14.027,72 y plus convenio 3.146,28); en 2027, 17.689,22 euros.\nÁrea 2, grupo E, nivel 2: en 2026, 17.094,00 euros brutos al año (salario base 13.969,22 y plus convenio 3.124,78); en 2027, 17.606,82 euros.",
+  "filas": [
+   {
+    "puesto": "Área 2, grupo A, nivel 1",
+    "base_2026": "20.175,48",
+    "plus_2026": "2.738,07",
+    "total_2026": "22.913,55",
+    "total_2027": "23.600,95",
+    "linea": "Área 2, grupo A, nivel 1: en 2026, 22.913,55 euros brutos al año (salario base 20.175,48 y plus convenio 2.738,07); en 2027, 23.600,95 euros."
+   },
+   {
+    "puesto": "Área 2, grupo B, nivel 1",
+    "base_2026": "18.732,71",
+    "plus_2026": "2.256,34",
+    "total_2026": "20.989,05",
+    "total_2027": "21.618,72",
+    "linea": "Área 2, grupo B, nivel 1: en 2026, 20.989,05 euros brutos al año (salario base 18.732,71 y plus convenio 2.256,34); en 2027, 21.618,72 euros."
+   },
+   {
+    "puesto": "Área 2, grupo B, nivel 2",
+    "base_2026": "16.841,04",
+    "plus_2026": "2.199,45",
+    "total_2026": "19.040,49",
+    "total_2027": "19.611,70",
+    "linea": "Área 2, grupo B, nivel 2: en 2026, 19.040,49 euros brutos al año (salario base 16.841,04 y plus convenio 2.199,45); en 2027, 19.611,70 euros."
+   },
+   {
+    "puesto": "Área 2, grupo C, nivel 1",
+    "base_2026": "15.337,68",
+    "plus_2026": "2.529,60",
+    "total_2026": "17.867,28",
+    "total_2027": "18.403,30",
+    "linea": "Área 2, grupo C, nivel 1: en 2026, 17.867,28 euros brutos al año (salario base 15.337,68 y plus convenio 2.529,60); en 2027, 18.403,30 euros."
+   },
+   {
+    "puesto": "Área 2, grupo C, nivel 2",
+    "base_2026": "14.867,47",
+    "plus_2026": "2.706,53",
+    "total_2026": "17.574,00",
+    "total_2027": "18.101,22",
+    "linea": "Área 2, grupo C, nivel 2: en 2026, 17.574,00 euros brutos al año (salario base 14.867,47 y plus convenio 2.706,53); en 2027, 18.101,22 euros."
+   },
+   {
+    "puesto": "Área 2, grupo C, nivel 3",
+    "base_2026": "14.677,47",
+    "plus_2026": "2.816,53",
+    "total_2026": "17.494,00",
+    "total_2027": "18.018,82",
+    "linea": "Área 2, grupo C, nivel 3: en 2026, 17.494,00 euros brutos al año (salario base 14.677,47 y plus convenio 2.816,53); en 2027, 18.018,82 euros."
+   },
+   {
+    "puesto": "Área 2, grupo D, nivel 1",
+    "base_2026": "14.728,77",
+    "plus_2026": "2.685,23",
+    "total_2026": "17.414,00",
+    "total_2027": "17.936,42",
+    "linea": "Área 2, grupo D, nivel 1: en 2026, 17.414,00 euros brutos al año (salario base 14.728,77 y plus convenio 2.685,23); en 2027, 17.936,42 euros."
+   },
+   {
+    "puesto": "Área 2, grupo D, nivel 2",
+    "base_2026": "14.676,70",
+    "plus_2026": "2.657,30",
+    "total_2026": "17.334,00",
+    "total_2027": "17.854,02",
+    "linea": "Área 2, grupo D, nivel 2: en 2026, 17.334,00 euros brutos al año (salario base 14.676,70 y plus convenio 2.657,30); en 2027, 17.854,02 euros."
+   },
+   {
+    "puesto": "Área 2, grupo D, nivel 3",
+    "base_2026": "14.515,79",
+    "plus_2026": "2.738,21",
+    "total_2026": "17.254,00",
+    "total_2027": "17.771,62",
+    "linea": "Área 2, grupo D, nivel 3: en 2026, 17.254,00 euros brutos al año (salario base 14.515,79 y plus convenio 2.738,21); en 2027, 17.771,62 euros."
+   },
+   {
+    "puesto": "Área 2, grupo E, nivel 1",
+    "base_2026": "14.027,72",
+    "plus_2026": "3.146,28",
+    "total_2026": "17.174,00",
+    "total_2027": "17.689,22",
+    "linea": "Área 2, grupo E, nivel 1: en 2026, 17.174,00 euros brutos al año (salario base 14.027,72 y plus convenio 3.146,28); en 2027, 17.689,22 euros."
+   },
+   {
+    "puesto": "Área 2, grupo E, nivel 2",
+    "base_2026": "13.969,22",
+    "plus_2026": "3.124,78",
+    "total_2026": "17.094,00",
+    "total_2027": "17.606,82",
+    "linea": "Área 2, grupo E, nivel 2: en 2026, 17.094,00 euros brutos al año (salario base 13.969,22 y plus convenio 3.124,78); en 2027, 17.606,82 euros."
+   }
+  ],
   "id": 59
  },
  {
   "numero": "Anexo I, Área 3",
   "titulo": "Anexo I, Área 3. Tablas salariales (sueldos) 2026 y 2027. Desarrollo de software, Programación y Explotación de Sistemas",
   "texto": "Área 3, grupo A, nivel 1: en 2026, 30.904,37 euros brutos al año (salario base 28.430,27 y plus convenio 2.474,10); en 2027, 31.831,50 euros.\nÁrea 3, grupo B, nivel 1: en 2026, 29.978,21 euros brutos al año (salario base 27.579,95 y plus convenio 2.398,26); en 2027, 30.877,56 euros.\nÁrea 3, grupo B, nivel 2: en 2026, 29.079,99 euros brutos al año (salario base 26.753,59 y plus convenio 2.326,40); en 2027, 29.952,39 euros.\nÁrea 3, grupo C, nivel 1: en 2026, 28.423,34 euros brutos al año (salario base 26.160,67 y plus convenio 2.262,67); en 2027, 29.276,04 euros.\nÁrea 3, grupo C, nivel 2: en 2026, 26.576,62 euros brutos al año (salario base 24.461,42 y plus convenio 2.115,20); en 2027, 27.373,92 euros.\nÁrea 3, grupo C, nivel 3: en 2026, 24.105,37 euros brutos al año (salario base 22.136,89 y plus convenio 1.968,48); en 2027, 24.828,53 euros.\nÁrea 3, grupo D, nivel 1: en 2026, 20.436,01 euros brutos al año (salario base 18.758,93 y plus convenio 1.677,08); en 2027, 21.049,09 euros.\nÁrea 3, grupo D, nivel 2: en 2026, 18.917,21 euros brutos al año (salario base 17.403,84 y plus convenio 1.513,37); en 2027, 19.484,73 euros.\nÁrea 3, grupo D, nivel 3: en 2026, 18.542,34 euros brutos al año (salario base 17.065,05 y plus convenio 1.477,29); en 2027, 19.098,61 euros.\nÁrea 3, grupo E, nivel 1: en 2026, 18.295,69 euros brutos al año (salario base 16.805,70 y plus convenio 1.489,99); en 2027, 18.844,56 euros.\nÁrea 3, grupo E, nivel 2: en 2026, 17.819,00 euros brutos al año (salario base 16.413,08 y plus convenio 1.405,92); en 2027, 18.353,57 euros.",
+  "filas": [
+   {
+    "puesto": "Área 3, grupo A, nivel 1",
+    "base_2026": "28.430,27",
+    "plus_2026": "2.474,10",
+    "total_2026": "30.904,37",
+    "total_2027": "31.831,50",
+    "linea": "Área 3, grupo A, nivel 1: en 2026, 30.904,37 euros brutos al año (salario base 28.430,27 y plus convenio 2.474,10); en 2027, 31.831,50 euros."
+   },
+   {
+    "puesto": "Área 3, grupo B, nivel 1",
+    "base_2026": "27.579,95",
+    "plus_2026": "2.398,26",
+    "total_2026": "29.978,21",
+    "total_2027": "30.877,56",
+    "linea": "Área 3, grupo B, nivel 1: en 2026, 29.978,21 euros brutos al año (salario base 27.579,95 y plus convenio 2.398,26); en 2027, 30.877,56 euros."
+   },
+   {
+    "puesto": "Área 3, grupo B, nivel 2",
+    "base_2026": "26.753,59",
+    "plus_2026": "2.326,40",
+    "total_2026": "29.079,99",
+    "total_2027": "29.952,39",
+    "linea": "Área 3, grupo B, nivel 2: en 2026, 29.079,99 euros brutos al año (salario base 26.753,59 y plus convenio 2.326,40); en 2027, 29.952,39 euros."
+   },
+   {
+    "puesto": "Área 3, grupo C, nivel 1",
+    "base_2026": "26.160,67",
+    "plus_2026": "2.262,67",
+    "total_2026": "28.423,34",
+    "total_2027": "29.276,04",
+    "linea": "Área 3, grupo C, nivel 1: en 2026, 28.423,34 euros brutos al año (salario base 26.160,67 y plus convenio 2.262,67); en 2027, 29.276,04 euros."
+   },
+   {
+    "puesto": "Área 3, grupo C, nivel 2",
+    "base_2026": "24.461,42",
+    "plus_2026": "2.115,20",
+    "total_2026": "26.576,62",
+    "total_2027": "27.373,92",
+    "linea": "Área 3, grupo C, nivel 2: en 2026, 26.576,62 euros brutos al año (salario base 24.461,42 y plus convenio 2.115,20); en 2027, 27.373,92 euros."
+   },
+   {
+    "puesto": "Área 3, grupo C, nivel 3",
+    "base_2026": "22.136,89",
+    "plus_2026": "1.968,48",
+    "total_2026": "24.105,37",
+    "total_2027": "24.828,53",
+    "linea": "Área 3, grupo C, nivel 3: en 2026, 24.105,37 euros brutos al año (salario base 22.136,89 y plus convenio 1.968,48); en 2027, 24.828,53 euros."
+   },
+   {
+    "puesto": "Área 3, grupo D, nivel 1",
+    "base_2026": "18.758,93",
+    "plus_2026": "1.677,08",
+    "total_2026": "20.436,01",
+    "total_2027": "21.049,09",
+    "linea": "Área 3, grupo D, nivel 1: en 2026, 20.436,01 euros brutos al año (salario base 18.758,93 y plus convenio 1.677,08); en 2027, 21.049,09 euros."
+   },
+   {
+    "puesto": "Área 3, grupo D, nivel 2",
+    "base_2026": "17.403,84",
+    "plus_2026": "1.513,37",
+    "total_2026": "18.917,21",
+    "total_2027": "19.484,73",
+    "linea": "Área 3, grupo D, nivel 2: en 2026, 18.917,21 euros brutos al año (salario base 17.403,84 y plus convenio 1.513,37); en 2027, 19.484,73 euros."
+   },
+   {
+    "puesto": "Área 3, grupo D, nivel 3",
+    "base_2026": "17.065,05",
+    "plus_2026": "1.477,29",
+    "total_2026": "18.542,34",
+    "total_2027": "19.098,61",
+    "linea": "Área 3, grupo D, nivel 3: en 2026, 18.542,34 euros brutos al año (salario base 17.065,05 y plus convenio 1.477,29); en 2027, 19.098,61 euros."
+   },
+   {
+    "puesto": "Área 3, grupo E, nivel 1",
+    "base_2026": "16.805,70",
+    "plus_2026": "1.489,99",
+    "total_2026": "18.295,69",
+    "total_2027": "18.844,56",
+    "linea": "Área 3, grupo E, nivel 1: en 2026, 18.295,69 euros brutos al año (salario base 16.805,70 y plus convenio 1.489,99); en 2027, 18.844,56 euros."
+   },
+   {
+    "puesto": "Área 3, grupo E, nivel 2",
+    "base_2026": "16.413,08",
+    "plus_2026": "1.405,92",
+    "total_2026": "17.819,00",
+    "total_2027": "18.353,57",
+    "linea": "Área 3, grupo E, nivel 2: en 2026, 17.819,00 euros brutos al año (salario base 16.413,08 y plus convenio 1.405,92); en 2027, 18.353,57 euros."
+   }
+  ],
   "id": 60
  },
  {
   "numero": "Anexo I, Área 4",
   "titulo": "Anexo I, Área 4. Tablas salariales (sueldos) 2026 y 2027. Consultoría",
   "texto": "Área 4, grupo A, nivel 1: en 2026, 31.021,24 euros brutos al año (salario base 28.486,27 y plus convenio 2.534,97); en 2027, 31.951,88 euros.\nÁrea 4, grupo B, nivel 1: en 2026, 30.853,02 euros brutos al año (salario base 27.767,72 y plus convenio 3.085,30); en 2027, 31.778,61 euros.\nÁrea 4, grupo B, nivel 2: en 2026, 29.949,83 euros brutos al año (salario base 26.954,84 y plus convenio 2.994,99); en 2027, 30.848,33 euros.\nÁrea 4, grupo C, nivel 1: en 2026, 28.970,97 euros brutos al año (salario base 26.073,88 y plus convenio 2.897,09); en 2027, 29.840,10 euros.\nÁrea 4, grupo C, nivel 2: en 2026, 27.076,93 euros brutos al año (salario base 24.369,25 y plus convenio 2.707,68); en 2027, 27.889,24 euros.\nÁrea 4, grupo C, nivel 3: en 2026, 24.409,33 euros brutos al año (salario base 21.968,39 y plus convenio 2.440,94); en 2027, 25.141,61 euros.\nÁrea 4, grupo D, nivel 1: en 2026, 20.686,62 euros brutos al año (salario base 18.617,95 y plus convenio 2.068,67); en 2027, 21.307,22 euros.\nÁrea 4, grupo D, nivel 2: en 2026, 19.479,45 euros brutos al año (salario base 17.531,50 y plus convenio 1.947,95); en 2027, 20.063,84 euros.\nÁrea 4, grupo D, nivel 3: en 2026, 18.930,26 euros brutos al año (salario base 17.037,23 y plus convenio 1.893,03); en 2027, 19.498,17 euros.\nÁrea 4, grupo E, nivel 1: en 2026, 18.407,38 euros brutos al año (salario base 16.595,14 y plus convenio 1.812,24); en 2027, 18.959,60 euros.\nÁrea 4, grupo E, nivel 2: en 2026, 18.210,40 euros brutos al año (salario base 16.389,36 y plus convenio 1.821,04); en 2027, 18.756,71 euros.",
+  "filas": [
+   {
+    "puesto": "Área 4, grupo A, nivel 1",
+    "base_2026": "28.486,27",
+    "plus_2026": "2.534,97",
+    "total_2026": "31.021,24",
+    "total_2027": "31.951,88",
+    "linea": "Área 4, grupo A, nivel 1: en 2026, 31.021,24 euros brutos al año (salario base 28.486,27 y plus convenio 2.534,97); en 2027, 31.951,88 euros."
+   },
+   {
+    "puesto": "Área 4, grupo B, nivel 1",
+    "base_2026": "27.767,72",
+    "plus_2026": "3.085,30",
+    "total_2026": "30.853,02",
+    "total_2027": "31.778,61",
+    "linea": "Área 4, grupo B, nivel 1: en 2026, 30.853,02 euros brutos al año (salario base 27.767,72 y plus convenio 3.085,30); en 2027, 31.778,61 euros."
+   },
+   {
+    "puesto": "Área 4, grupo B, nivel 2",
+    "base_2026": "26.954,84",
+    "plus_2026": "2.994,99",
+    "total_2026": "29.949,83",
+    "total_2027": "30.848,33",
+    "linea": "Área 4, grupo B, nivel 2: en 2026, 29.949,83 euros brutos al año (salario base 26.954,84 y plus convenio 2.994,99); en 2027, 30.848,33 euros."
+   },
+   {
+    "puesto": "Área 4, grupo C, nivel 1",
+    "base_2026": "26.073,88",
+    "plus_2026": "2.897,09",
+    "total_2026": "28.970,97",
+    "total_2027": "29.840,10",
+    "linea": "Área 4, grupo C, nivel 1: en 2026, 28.970,97 euros brutos al año (salario base 26.073,88 y plus convenio 2.897,09); en 2027, 29.840,10 euros."
+   },
+   {
+    "puesto": "Área 4, grupo C, nivel 2",
+    "base_2026": "24.369,25",
+    "plus_2026": "2.707,68",
+    "total_2026": "27.076,93",
+    "total_2027": "27.889,24",
+    "linea": "Área 4, grupo C, nivel 2: en 2026, 27.076,93 euros brutos al año (salario base 24.369,25 y plus convenio 2.707,68); en 2027, 27.889,24 euros."
+   },
+   {
+    "puesto": "Área 4, grupo C, nivel 3",
+    "base_2026": "21.968,39",
+    "plus_2026": "2.440,94",
+    "total_2026": "24.409,33",
+    "total_2027": "25.141,61",
+    "linea": "Área 4, grupo C, nivel 3: en 2026, 24.409,33 euros brutos al año (salario base 21.968,39 y plus convenio 2.440,94); en 2027, 25.141,61 euros."
+   },
+   {
+    "puesto": "Área 4, grupo D, nivel 1",
+    "base_2026": "18.617,95",
+    "plus_2026": "2.068,67",
+    "total_2026": "20.686,62",
+    "total_2027": "21.307,22",
+    "linea": "Área 4, grupo D, nivel 1: en 2026, 20.686,62 euros brutos al año (salario base 18.617,95 y plus convenio 2.068,67); en 2027, 21.307,22 euros."
+   },
+   {
+    "puesto": "Área 4, grupo D, nivel 2",
+    "base_2026": "17.531,50",
+    "plus_2026": "1.947,95",
+    "total_2026": "19.479,45",
+    "total_2027": "20.063,84",
+    "linea": "Área 4, grupo D, nivel 2: en 2026, 19.479,45 euros brutos al año (salario base 17.531,50 y plus convenio 1.947,95); en 2027, 20.063,84 euros."
+   },
+   {
+    "puesto": "Área 4, grupo D, nivel 3",
+    "base_2026": "17.037,23",
+    "plus_2026": "1.893,03",
+    "total_2026": "18.930,26",
+    "total_2027": "19.498,17",
+    "linea": "Área 4, grupo D, nivel 3: en 2026, 18.930,26 euros brutos al año (salario base 17.037,23 y plus convenio 1.893,03); en 2027, 19.498,17 euros."
+   },
+   {
+    "puesto": "Área 4, grupo E, nivel 1",
+    "base_2026": "16.595,14",
+    "plus_2026": "1.812,24",
+    "total_2026": "18.407,38",
+    "total_2027": "18.959,60",
+    "linea": "Área 4, grupo E, nivel 1: en 2026, 18.407,38 euros brutos al año (salario base 16.595,14 y plus convenio 1.812,24); en 2027, 18.959,60 euros."
+   },
+   {
+    "puesto": "Área 4, grupo E, nivel 2",
+    "base_2026": "16.389,36",
+    "plus_2026": "1.821,04",
+    "total_2026": "18.210,40",
+    "total_2027": "18.756,71",
+    "linea": "Área 4, grupo E, nivel 2: en 2026, 18.210,40 euros brutos al año (salario base 16.389,36 y plus convenio 1.821,04); en 2027, 18.756,71 euros."
+   }
+  ],
   "id": 61
  },
  {
   "numero": "Anexo I, Área 5",
   "titulo": "Anexo I, Área 5. Tablas salariales (sueldos) 2026 y 2027. Ciberseguridad",
   "texto": "Área 5, grupo A, nivel 1: en 2026, 35.674,43 euros brutos al año (salario base 32.106,98 y plus convenio 3.567,45); en 2027, 36.744,66 euros.\nÁrea 5, grupo B, nivel 1: en 2026, 35.480,98 euros brutos al año (salario base 31.932,88 y plus convenio 3.548,10); en 2027, 36.545,41 euros.\nÁrea 5, grupo B, nivel 2: en 2026, 34.442,32 euros brutos al año (salario base 30.998,09 y plus convenio 3.444,23); en 2027, 35.475,59 euros.\nÁrea 5, grupo C, nivel 1: en 2026, 33.316,62 euros brutos al año (salario base 29.984,96 y plus convenio 3.331,66); en 2027, 34.316,12 euros.\nÁrea 5, grupo C, nivel 2: en 2026, 31.138,47 euros brutos al año (salario base 28.024,63 y plus convenio 3.113,84); en 2027, 32.072,63 euros.\nÁrea 5, grupo C, nivel 3: en 2026, 28.070,72 euros brutos al año (salario base 25.263,65 y plus convenio 2.807,07); en 2027, 28.912,84 euros.\nÁrea 5, grupo D, nivel 1: en 2026, 23.375,89 euros brutos al año (salario base 21.038,30 y plus convenio 2.337,59); en 2027, 24.077,17 euros.\nÁrea 5, grupo D, nivel 2: en 2026, 22.011,78 euros brutos al año (salario base 19.810,60 y plus convenio 2.201,18); en 2027, 22.672,14 euros.\nÁrea 5, grupo D, nivel 3: en 2026, 21.391,20 euros brutos al año (salario base 19.252,08 y plus convenio 2.139,12); en 2027, 22.032,93 euros.\nÁrea 5, grupo E, nivel 1: en 2026, 20.248,14 euros brutos al año (salario base 18.223,32 y plus convenio 2.024,82); en 2027, 20.855,58 euros.\nÁrea 5, grupo E, nivel 2: en 2026, 20.031,44 euros brutos al año (salario base 18.028,30 y plus convenio 2.003,14); en 2027, 20.632,38 euros.",
+  "filas": [
+   {
+    "puesto": "Área 5, grupo A, nivel 1",
+    "base_2026": "32.106,98",
+    "plus_2026": "3.567,45",
+    "total_2026": "35.674,43",
+    "total_2027": "36.744,66",
+    "linea": "Área 5, grupo A, nivel 1: en 2026, 35.674,43 euros brutos al año (salario base 32.106,98 y plus convenio 3.567,45); en 2027, 36.744,66 euros."
+   },
+   {
+    "puesto": "Área 5, grupo B, nivel 1",
+    "base_2026": "31.932,88",
+    "plus_2026": "3.548,10",
+    "total_2026": "35.480,98",
+    "total_2027": "36.545,41",
+    "linea": "Área 5, grupo B, nivel 1: en 2026, 35.480,98 euros brutos al año (salario base 31.932,88 y plus convenio 3.548,10); en 2027, 36.545,41 euros."
+   },
+   {
+    "puesto": "Área 5, grupo B, nivel 2",
+    "base_2026": "30.998,09",
+    "plus_2026": "3.444,23",
+    "total_2026": "34.442,32",
+    "total_2027": "35.475,59",
+    "linea": "Área 5, grupo B, nivel 2: en 2026, 34.442,32 euros brutos al año (salario base 30.998,09 y plus convenio 3.444,23); en 2027, 35.475,59 euros."
+   },
+   {
+    "puesto": "Área 5, grupo C, nivel 1",
+    "base_2026": "29.984,96",
+    "plus_2026": "3.331,66",
+    "total_2026": "33.316,62",
+    "total_2027": "34.316,12",
+    "linea": "Área 5, grupo C, nivel 1: en 2026, 33.316,62 euros brutos al año (salario base 29.984,96 y plus convenio 3.331,66); en 2027, 34.316,12 euros."
+   },
+   {
+    "puesto": "Área 5, grupo C, nivel 2",
+    "base_2026": "28.024,63",
+    "plus_2026": "3.113,84",
+    "total_2026": "31.138,47",
+    "total_2027": "32.072,63",
+    "linea": "Área 5, grupo C, nivel 2: en 2026, 31.138,47 euros brutos al año (salario base 28.024,63 y plus convenio 3.113,84); en 2027, 32.072,63 euros."
+   },
+   {
+    "puesto": "Área 5, grupo C, nivel 3",
+    "base_2026": "25.263,65",
+    "plus_2026": "2.807,07",
+    "total_2026": "28.070,72",
+    "total_2027": "28.912,84",
+    "linea": "Área 5, grupo C, nivel 3: en 2026, 28.070,72 euros brutos al año (salario base 25.263,65 y plus convenio 2.807,07); en 2027, 28.912,84 euros."
+   },
+   {
+    "puesto": "Área 5, grupo D, nivel 1",
+    "base_2026": "21.038,30",
+    "plus_2026": "2.337,59",
+    "total_2026": "23.375,89",
+    "total_2027": "24.077,17",
+    "linea": "Área 5, grupo D, nivel 1: en 2026, 23.375,89 euros brutos al año (salario base 21.038,30 y plus convenio 2.337,59); en 2027, 24.077,17 euros."
+   },
+   {
+    "puesto": "Área 5, grupo D, nivel 2",
+    "base_2026": "19.810,60",
+    "plus_2026": "2.201,18",
+    "total_2026": "22.011,78",
+    "total_2027": "22.672,14",
+    "linea": "Área 5, grupo D, nivel 2: en 2026, 22.011,78 euros brutos al año (salario base 19.810,60 y plus convenio 2.201,18); en 2027, 22.672,14 euros."
+   },
+   {
+    "puesto": "Área 5, grupo D, nivel 3",
+    "base_2026": "19.252,08",
+    "plus_2026": "2.139,12",
+    "total_2026": "21.391,20",
+    "total_2027": "22.032,93",
+    "linea": "Área 5, grupo D, nivel 3: en 2026, 21.391,20 euros brutos al año (salario base 19.252,08 y plus convenio 2.139,12); en 2027, 22.032,93 euros."
+   },
+   {
+    "puesto": "Área 5, grupo E, nivel 1",
+    "base_2026": "18.223,32",
+    "plus_2026": "2.024,82",
+    "total_2026": "20.248,14",
+    "total_2027": "20.855,58",
+    "linea": "Área 5, grupo E, nivel 1: en 2026, 20.248,14 euros brutos al año (salario base 18.223,32 y plus convenio 2.024,82); en 2027, 20.855,58 euros."
+   },
+   {
+    "puesto": "Área 5, grupo E, nivel 2",
+    "base_2026": "18.028,30",
+    "plus_2026": "2.003,14",
+    "total_2026": "20.031,44",
+    "total_2027": "20.632,38",
+    "linea": "Área 5, grupo E, nivel 2: en 2026, 20.031,44 euros brutos al año (salario base 18.028,30 y plus convenio 2.003,14); en 2027, 20.632,38 euros."
+   }
+  ],
   "id": 62
  },
  {
   "numero": "Anexo I, Área 6",
   "titulo": "Anexo I, Área 6. Tablas salariales (sueldos) 2026 y 2027. Estudios de mercado",
   "texto": "Área 6, grupo A, nivel 1: en 2026, 22.557,27 euros brutos al año (salario base 19.997,34 y plus convenio 2.559,93); en 2027, 23.233,99 euros.\nÁrea 6, grupo B, nivel 1: en 2026, 20.635,33 euros brutos al año (salario base 18.555,85 y plus convenio 2.079,48); en 2027, 21.254,39 euros.\nÁrea 6, grupo B, nivel 2: en 2026, 18.658,93 euros brutos al año (salario base 16.650,25 y plus convenio 2.008,68); en 2027, 19.218,70 euros.\nÁrea 6, grupo C, nivel 1: en 2026, 17.654,00 euros brutos al año (salario base 15.337,80 y plus convenio 2.316,20); en 2027, 18.183,62 euros.\nÁrea 6, grupo C, nivel 2: en 2026, 17.574,00 euros brutos al año (salario base 15.025,77 y plus convenio 2.548,23); en 2027, 18.101,22 euros.\nÁrea 6, grupo C, nivel 3: en 2026, 17.494,00 euros brutos al año (salario base 14.815,66 y plus convenio 2.678,34); en 2027, 18.018,82 euros.\nÁrea 6, grupo D, nivel 1: en 2026, 17.414,00 euros brutos al año (salario base 14.850,66 y plus convenio 2.563,34); en 2027, 17.936,42 euros.\nÁrea 6, grupo D, nivel 2: en 2026, 17.334,00 euros brutos al año (salario base 14.780,70 y plus convenio 2.553,30); en 2027, 17.854,02 euros.\nÁrea 6, grupo D, nivel 3: en 2026, 17.254,00 euros brutos al año (salario base 14.598,61 y plus convenio 2.655,39); en 2027, 17.771,62 euros.\nÁrea 6, grupo E, nivel 1: en 2026, 17.174,00 euros brutos al año (salario base 14.074,09 y plus convenio 3.099,91); en 2027, 17.689,22 euros.\nÁrea 6, grupo E, nivel 2: en 2026, 17.094,00 euros brutos al año (salario base 13.979,47 y plus convenio 3.114,53); en 2027, 17.606,82 euros.",
+  "filas": [
+   {
+    "puesto": "Área 6, grupo A, nivel 1",
+    "base_2026": "19.997,34",
+    "plus_2026": "2.559,93",
+    "total_2026": "22.557,27",
+    "total_2027": "23.233,99",
+    "linea": "Área 6, grupo A, nivel 1: en 2026, 22.557,27 euros brutos al año (salario base 19.997,34 y plus convenio 2.559,93); en 2027, 23.233,99 euros."
+   },
+   {
+    "puesto": "Área 6, grupo B, nivel 1",
+    "base_2026": "18.555,85",
+    "plus_2026": "2.079,48",
+    "total_2026": "20.635,33",
+    "total_2027": "21.254,39",
+    "linea": "Área 6, grupo B, nivel 1: en 2026, 20.635,33 euros brutos al año (salario base 18.555,85 y plus convenio 2.079,48); en 2027, 21.254,39 euros."
+   },
+   {
+    "puesto": "Área 6, grupo B, nivel 2",
+    "base_2026": "16.650,25",
+    "plus_2026": "2.008,68",
+    "total_2026": "18.658,93",
+    "total_2027": "19.218,70",
+    "linea": "Área 6, grupo B, nivel 2: en 2026, 18.658,93 euros brutos al año (salario base 16.650,25 y plus convenio 2.008,68); en 2027, 19.218,70 euros."
+   },
+   {
+    "puesto": "Área 6, grupo C, nivel 1",
+    "base_2026": "15.337,80",
+    "plus_2026": "2.316,20",
+    "total_2026": "17.654,00",
+    "total_2027": "18.183,62",
+    "linea": "Área 6, grupo C, nivel 1: en 2026, 17.654,00 euros brutos al año (salario base 15.337,80 y plus convenio 2.316,20); en 2027, 18.183,62 euros."
+   },
+   {
+    "puesto": "Área 6, grupo C, nivel 2",
+    "base_2026": "15.025,77",
+    "plus_2026": "2.548,23",
+    "total_2026": "17.574,00",
+    "total_2027": "18.101,22",
+    "linea": "Área 6, grupo C, nivel 2: en 2026, 17.574,00 euros brutos al año (salario base 15.025,77 y plus convenio 2.548,23); en 2027, 18.101,22 euros."
+   },
+   {
+    "puesto": "Área 6, grupo C, nivel 3",
+    "base_2026": "14.815,66",
+    "plus_2026": "2.678,34",
+    "total_2026": "17.494,00",
+    "total_2027": "18.018,82",
+    "linea": "Área 6, grupo C, nivel 3: en 2026, 17.494,00 euros brutos al año (salario base 14.815,66 y plus convenio 2.678,34); en 2027, 18.018,82 euros."
+   },
+   {
+    "puesto": "Área 6, grupo D, nivel 1",
+    "base_2026": "14.850,66",
+    "plus_2026": "2.563,34",
+    "total_2026": "17.414,00",
+    "total_2027": "17.936,42",
+    "linea": "Área 6, grupo D, nivel 1: en 2026, 17.414,00 euros brutos al año (salario base 14.850,66 y plus convenio 2.563,34); en 2027, 17.936,42 euros."
+   },
+   {
+    "puesto": "Área 6, grupo D, nivel 2",
+    "base_2026": "14.780,70",
+    "plus_2026": "2.553,30",
+    "total_2026": "17.334,00",
+    "total_2027": "17.854,02",
+    "linea": "Área 6, grupo D, nivel 2: en 2026, 17.334,00 euros brutos al año (salario base 14.780,70 y plus convenio 2.553,30); en 2027, 17.854,02 euros."
+   },
+   {
+    "puesto": "Área 6, grupo D, nivel 3",
+    "base_2026": "14.598,61",
+    "plus_2026": "2.655,39",
+    "total_2026": "17.254,00",
+    "total_2027": "17.771,62",
+    "linea": "Área 6, grupo D, nivel 3: en 2026, 17.254,00 euros brutos al año (salario base 14.598,61 y plus convenio 2.655,39); en 2027, 17.771,62 euros."
+   },
+   {
+    "puesto": "Área 6, grupo E, nivel 1",
+    "base_2026": "14.074,09",
+    "plus_2026": "3.099,91",
+    "total_2026": "17.174,00",
+    "total_2027": "17.689,22",
+    "linea": "Área 6, grupo E, nivel 1: en 2026, 17.174,00 euros brutos al año (salario base 14.074,09 y plus convenio 3.099,91); en 2027, 17.689,22 euros."
+   },
+   {
+    "puesto": "Área 6, grupo E, nivel 2",
+    "base_2026": "13.979,47",
+    "plus_2026": "3.114,53",
+    "total_2026": "17.094,00",
+    "total_2027": "17.606,82",
+    "linea": "Área 6, grupo E, nivel 2: en 2026, 17.094,00 euros brutos al año (salario base 13.979,47 y plus convenio 3.114,53); en 2027, 17.606,82 euros."
+   }
+  ],
   "id": 63
  },
  {
   "numero": "Anexo I, Titulados",
   "titulo": "Anexo I, Titulados. Tablas salariales (sueldos) 2026 y 2027.",
   "texto": "Tit. grado superior: en 2026, 29.949,83 euros brutos al año (salario base 26.954,84 y plus convenio 2.994,99); en 2027, 30.848,33 euros.\nTit. grado medio: en 2026, 21.355,39 euros brutos al año (salario base 19.219,86 y plus convenio 2.135,53); en 2027, 21.996,06 euros.\nDelineante: en 2026, 17.094,00 euros brutos al año (salario base 15.384,60 y plus convenio 1.709,40); en 2027, 17.606,82 euros.",
+  "filas": [
+   {
+    "puesto": "Tit. grado superior",
+    "base_2026": "26.954,84",
+    "plus_2026": "2.994,99",
+    "total_2026": "29.949,83",
+    "total_2027": "30.848,33",
+    "linea": "Tit. grado superior: en 2026, 29.949,83 euros brutos al año (salario base 26.954,84 y plus convenio 2.994,99); en 2027, 30.848,33 euros."
+   },
+   {
+    "puesto": "Tit. grado medio",
+    "base_2026": "19.219,86",
+    "plus_2026": "2.135,53",
+    "total_2026": "21.355,39",
+    "total_2027": "21.996,06",
+    "linea": "Tit. grado medio: en 2026, 21.355,39 euros brutos al año (salario base 19.219,86 y plus convenio 2.135,53); en 2027, 21.996,06 euros."
+   },
+   {
+    "puesto": "Delineante",
+    "base_2026": "15.384,60",
+    "plus_2026": "1.709,40",
+    "total_2026": "17.094,00",
+    "total_2027": "17.606,82",
+    "linea": "Delineante: en 2026, 17.094,00 euros brutos al año (salario base 15.384,60 y plus convenio 1.709,40); en 2027, 17.606,82 euros."
+   }
+  ],
   "id": 64
  }
 ]

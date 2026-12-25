@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pregunta al convenio</title>
+  <title>¿Dónde lo pone?</title>
   <link rel="icon" href="favicon.svg">
   <link rel="stylesheet" href="style.css">
   <script src="tema.js"></script>
@@ -11,8 +11,8 @@
 <body>
   <header>
     <div>
-      <h1 data-texto="titulo">Pregunta al convenio</h1>
-      <p class="subtitulo"><span data-texto="subtitulo">XIX Convenio de consultoría y tecnologías de la información</span> · <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7766">BOE-A-2025-7766</a></p>
+      <h1>¿Dónde lo <span class="rotulado">pone</span>?</h1>
+      <p class="lema" data-texto="lema">Pregunta por tu convenio y te enseña la frase</p>
     </div>
     <div class="opciones">
       <select id="idioma" aria-label="Idioma">
@@ -24,42 +24,53 @@
     </div>
   </header>
 
+  <form id="formulario">
+    <label for="pregunta" data-texto="tuPregunta">Tu pregunta</label>
+    <div class="linea">
+      <input id="pregunta" type="text" minlength="5" maxlength="300" required autocomplete="off">
+      <button id="enviar" type="submit" data-texto="preguntar">Preguntar</button>
+    </div>
+  </form>
+
   <main>
-    <section>
-      <form id="formulario">
-        <label for="pregunta" data-texto="tuPregunta">Tu pregunta</label>
-        <textarea id="pregunta" rows="3" minlength="5" maxlength="300" required></textarea>
-        <button id="enviar" type="submit" data-texto="preguntar">Preguntar</button>
-      </form>
-
-      <p class="rotulo" data-texto="porEjemplo">Por ejemplo</p>
-      <ul id="ejemplos">
-        <li><button type="button" data-texto="ejemploVacaciones">¿Cuántos días de vacaciones tengo?</button></li>
-        <li><button type="button" data-texto="ejemploPrueba">¿Cuánto dura el periodo de prueba?</button></li>
-        <li><button type="button" data-texto="ejemploBoda">¿Cuántos días me dan si me caso?</button></li>
-      </ul>
-
-      <div aria-live="polite">
-        <p id="estado"></p>
-        <div id="resultado" hidden>
-          <p id="respuesta"></p>
-          <p class="rotulo" data-texto="citas">Citas</p>
-          <ol id="citas"></ol>
+    <div class="hoja">
+      <aside>
+        <div aria-live="polite">
+          <p id="estado"></p>
+          <div id="nota" hidden>
+            <p id="respuesta"></p>
+            <ul id="citas"></ul>
+          </div>
         </div>
-      </div>
+        <div id="ejemplos">
+          <p class="rotulo" data-texto="porEjemplo">Por ejemplo</p>
+          <button type="button" data-texto="ejemploVacaciones">¿Cuántos días de vacaciones tengo?</button>
+          <button type="button" data-texto="ejemploBoda">¿Cuántos días me dan si me caso?</button>
+          <button type="button" data-texto="ejemploSueldo">¿Cuánto cobra un programador del grupo C?</button>
+        </div>
+      </aside>
 
-      <p class="aviso" data-texto="aviso">No es asesoramiento legal. Sueldos según las tablas de 2026 y 2027 (BOE-A-2026-9024).</p>
-    </section>
+      <article>
+        <div id="portada">
+          <h2>XIX Convenio colectivo estatal de empresas de consultoría, tecnologías de la información y estudios de mercado y de la opinión pública</h2>
+          <p data-texto="portada">Pregunta arriba o abre un artículo desde las pestañas. La respuesta aparece al margen y la frase en la que se apoya, subrayada aquí.</p>
+          <ul>
+            <li><a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7766">BOE-A-2025-7766</a></li>
+            <li><a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9024">BOE-A-2026-9024</a></li>
+          </ul>
+        </div>
+        <div id="apartado" hidden>
+          <h2 id="apartado-titulo"></h2>
+          <div id="apartado-texto"></div>
+        </div>
+      </article>
+    </div>
 
-    <article id="articulo">
-      <h2 id="articulo-titulo" data-texto="textoConvenio">Texto del convenio</h2>
-      <div id="articulo-texto">
-        <p data-texto="textoVacio">Aquí aparece el artículo citado, con el fragmento subrayado.</p>
-      </div>
-    </article>
+    <nav id="pestanas" aria-label="Índice del convenio"></nav>
   </main>
 
   <footer>
+    <p data-texto="aviso">No es asesoramiento legal. El texto oficial es el del BOE.</p>
     <a href="https://anna-dev.vercel.app/">@costanna</a>
   </footer>
 

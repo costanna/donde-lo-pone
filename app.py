@@ -8,7 +8,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from responder import responder
+from responder import ARTICULOS, responder
 
 load_dotenv()
 
@@ -41,6 +41,12 @@ def sumar_uso():
 @app.get("/api/health")
 def health():
     return {"status": "UP"}
+
+
+# La pantalla lo pide entero para poder hojearlo sin más llamadas
+@app.get("/api/convenio")
+def convenio():
+    return list(ARTICULOS.values())
 
 
 @app.post("/api/preguntar")

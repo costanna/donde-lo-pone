@@ -43,9 +43,8 @@ def validar_citas(citas, fragmentos):
             continue
         articulo = ARTICULOS[fragmento["articulo_id"]]
         validas.append({
+            "id": articulo["id"],
             "numero": articulo["numero"],
-            "titulo": articulo["titulo"],
-            "articulo": articulo["texto"],
             "texto": literal,
         })
     return validas

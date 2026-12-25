@@ -93,15 +93,26 @@ def separar_tablas(xml, nombres_de_areas):
             f"(salario base {base_2026} y plus convenio {plus_2026}); "
             f"en 2027, {total_2027} euros."
         )
-        lineas.setdefault(grupo, []).append(linea)
+        lineas.setdefault(grupo, []).append({
+            "puesto": puesto,
+            "base_2026": base_2026,
+            "plus_2026": plus_2026,
+            "total_2026": total_2026,
+            "total_2027": total_2027,
+            "linea": linea,
+        })
 
     apartados = []
     for grupo, filas in lineas.items():
         descripcion = nombres_de_areas.get(grupo, "")
+        textos = []
+        for fila in filas:
+            textos.append(fila["linea"])
         apartados.append({
             "numero": f"Anexo I, {grupo}",
             "titulo": f"Anexo I, {grupo}. Tablas salariales (sueldos) 2026 y 2027. {descripcion}".strip(),
-            "texto": "\n".join(filas),
+            "texto": "\n".join(textos),
+            "filas": filas,
         })
     return apartados
 

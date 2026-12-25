@@ -17,3 +17,9 @@ def test_corta_al_pasar_el_cupo_diario(monkeypatch):
     respuesta = cliente.post("/api/preguntar", json={"pregunta": "¿Cuántas vacaciones hay?"})
 
     assert respuesta.status_code == 429
+
+
+def test_devuelve_el_convenio_con_las_tablas():
+    apartados = cliente.get("/api/convenio").json()
+
+    assert any(apartado["numero"] == "Anexo I, Área 3" for apartado in apartados)
