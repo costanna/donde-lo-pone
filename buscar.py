@@ -1,7 +1,6 @@
-import os
-
-import psycopg
 from psycopg.rows import dict_row
+
+from base_datos import conectar
 
 CONSULTA = """
 SELECT articulo_id, titulo, texto
@@ -21,12 +20,14 @@ ORDER BY id
 
 
 def buscar_por_titulo(comienzo):
-    with psycopg.connect(os.environ["DATABASE_URL"], row_factory=dict_row) as conexion:
-        return conexion.execute(POR_TITULO, (comienzo + "%",)).fetchall()
+    with conectar() as conexion:
+        cursor = conexion.cursor(row_factory=dict_row)
+        return cursor.execute(POR_TITULO, (comienzo + "%",)).fetchall()
 
 
 def buscar(terminos, cuantos=5):
     # Con "or" basta con que aparezca una palabra; el orden lo decide la puntuación
     texto = " or ".join(terminos)
-    with psycopg.connect(os.environ["DATABASE_URL"], row_factory=dict_row) as conexion:
-        return conexion.execute(CONSULTA, (texto, cuantos)).fetchall()
+    with conectar() as conexion:
+        cursor = conexion.cursor(row_factory=dict_row)
+        return cursor.execute(CONSULTA, (texto, cuantos)).fetchall()

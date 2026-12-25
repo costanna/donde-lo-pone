@@ -1,9 +1,10 @@
 import json
-import os
 import sys
 
 import psycopg
 from dotenv import load_dotenv
+
+from base_datos import conectar
 
 # Un artículo largo no cabe entero en la petición al modelo, por eso se trocea
 TAMANO_MAXIMO = 2500
@@ -43,7 +44,7 @@ def trocear(texto):
 
 def guardar(articulos):
     try:
-        with psycopg.connect(os.environ["DATABASE_URL"]) as conexion:
+        with conectar() as conexion:
             conexion.execute(TABLAS)
             for articulo in articulos:
                 for trozo in trocear(articulo["texto"]):

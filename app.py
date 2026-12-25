@@ -1,4 +1,3 @@
-import os
 from typing import Literal
 
 import httpx
@@ -8,6 +7,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
+from base_datos import conectar
 from responder import ARTICULOS, responder
 
 load_dotenv()
@@ -30,7 +30,7 @@ class Pregunta(BaseModel):
 
 def sumar_uso():
     try:
-        with psycopg.connect(os.environ["DATABASE_URL"]) as conexion:
+        with conectar() as conexion:
             return conexion.execute(SUMAR_USO).fetchone()[0]
     except psycopg.Error as error:
         print("Error al contar la pregunta:", error)
