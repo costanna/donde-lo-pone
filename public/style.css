@@ -323,6 +323,20 @@ footer {
     padding: 20px;
   }
 
+  /* El puesto va en una línea para que la fila no se haga altísima */
+  table {
+    font-size: 0.75rem;
+  }
+
+  th,
+  td {
+    padding: 6px 4px;
+  }
+
+  td:first-child {
+    white-space: nowrap;
+  }
+
   aside {
     border-right: none;
     border-bottom: 1px solid var(--linea);
