@@ -1,5 +1,6 @@
 import json
 import os
+import sys
 
 import psycopg
 from dotenv import load_dotenv
@@ -56,6 +57,8 @@ def guardar(articulos):
 
 
 if __name__ == "__main__":
+    # Sin esto Windows rompe los acentos al redirigir la salida
+    sys.stdout.reconfigure(encoding="utf-8")
     load_dotenv()
     with open("datos/convenio.json", encoding="utf-8") as archivo:
         guardar(json.load(archivo))

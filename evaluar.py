@@ -1,4 +1,5 @@
 import json
+import sys
 import time
 
 from dotenv import load_dotenv
@@ -53,4 +54,6 @@ def evaluar():
 
 
 if __name__ == "__main__":
+    # Sin esto Windows rompe los acentos al redirigir la salida
+    sys.stdout.reconfigure(encoding="utf-8")
     evaluar()

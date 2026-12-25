@@ -41,13 +41,13 @@ pytest
 python evaluar.py
 ```
 
-Con `openai/gpt-oss-120b`, las 16 preguntas salieron bien: las 10 normales citan el artículo esperado y las 6 restantes contestan «no lo sé».
+Con `openai/gpt-oss-120b`, las 16 preguntas salieron bien: las 11 normales citan el apartado esperado y las 5 restantes contestan «no lo sé».
 
-Los tests no llaman al modelo. `evaluar.py` sí: pasa 16 preguntas (normales, fuera de tema y con trampa) y cuenta por separado si la búsqueda encuentra el artículo y si la respuesta lo cita (o dice «no lo sé» cuando toca). No juzga si la redacción es correcta. Tarda unos minutos por los límites del plan gratuito.
+Los tests no llaman al modelo. `evaluar.py` sí: pasa 16 preguntas (normales, fuera de tema y con trampa) y cuenta por separado si la búsqueda encuentra el artículo y si la respuesta lo cita (o dice «no lo sé» cuando toca). No juzga si la redacción es correcta. Tarda más de un cuarto de hora por los límites del plan gratuito y gasta buena parte de la cuota diaria, la misma que usa la aplicación.
 
 ## Límites
 
-- No incluye los anexos, así que no sabe de sueldos. Los importes de dietas o teletrabajo son los del texto de abril de 2025.
+- Los sueldos salen de las tablas de 2026 y 2027 ([BOE-A-2026-9024](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9024)). Si hay una revisión posterior, hay que volver a descargar.
 - No es asesoramiento legal.
 - 50 preguntas al día, por la cuota del plan gratuito del modelo.
 
