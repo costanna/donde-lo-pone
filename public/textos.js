@@ -1,6 +1,6 @@
 const TEXTOS = {
   es: {
-    lema: "Pregunta por tu convenio y te enseña la frase",
+    lema: "Pregunta por el convenio de consultoría y tecnología en España y te enseña la frase",
     idioma: "Idioma",
     indice: "Índice del convenio",
     modoOscuro: "Modo oscuro",
@@ -30,7 +30,7 @@ const TEXTOS = {
     noCopiada: "No se ha podido copiar",
   },
   ca: {
-    lema: "Pregunta pel teu conveni i t'ensenya la frase",
+    lema: "Pregunta pel conveni de consultoria i tecnologia a Espanya i t'ensenya la frase",
     idioma: "Idioma",
     indice: "Índex del conveni",
     modoOscuro: "Mode fosc",
@@ -60,7 +60,7 @@ const TEXTOS = {
     noCopiada: "No s'ha pogut copiar",
   },
   en: {
-    lema: "Ask about your collective agreement and see the exact sentence",
+    lema: "Ask about Spain's consulting and tech collective agreement and see the exact sentence",
     idioma: "Language",
     indice: "Agreement index",
     modoOscuro: "Dark mode",
